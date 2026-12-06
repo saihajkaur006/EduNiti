@@ -6,4 +6,5 @@ pydantic-settings==2.16.3
 SQLAlchemy==2.1.9
 pg8000==1.31.6
 openai==3.57.0
+httpx==0.28.1
 alembic==1.20.1
