@@ -20,6 +20,8 @@
 Take an interest quiz, get careers ranked for you, the best colleges across India for them, the entrance exams<br>
 and the scholarships you qualify for, explained by AI that is only allowed to talk about real, checked data.
 
+<a href="https://edu-niti-lovat.vercel.app"><img alt="Open the live site" src="https://img.shields.io/badge/%E2%96%B6%20Live%20demo-edu--niti--lovat.vercel.app-FF8A3D?style=for-the-badge"></a>
+
 [✨ Features](#-features) · [📸 Screenshots](#-screenshots) · [🧠 How it works](#-how-it-works) · [🏗️ Architecture](#️-architecture) · [🚀 Run it](#-run-it-locally) · [☁️ Deploy](#️-deploy)
 
 </div>
@@ -367,7 +369,7 @@ frontend/vercel.json     Vercel config (website + /api rewrite)
 - [x] React website, accounts, Google sign-in, password reset, saved results
 - [x] Whole website in English and Hindi
 - [x] End-to-end evaluation suite
-- [ ] Deploy to Vercel + Render
+- [x] Live on Vercel + Render: https://edu-niti-lovat.vercel.app
 - [ ] Official fees for more colleges, district coordinates, state scholarship schemes
 
 <div align="center">
