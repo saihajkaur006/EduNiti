@@ -1,0 +1,53 @@
+# Render Blueprint for the EduNiti backend (FastAPI). The website is on Vercel, which forwards
+# /api/* here (frontend/vercel.json), so the browser sees one address and the sign-in cookie works.
+# Keys are not stored here: Render asks for every "sync: false" value when the Blueprint is created.
+services:
+  - type: web
+    name: eduniti-api
+    runtime: python
+    plan: free
+    region: singapore  # closest Render region to India
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    # --proxy-headers: read the student's real IP from Render/Vercel, used to limit login attempts
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --proxy-headers --forwarded-allow-ips "*"
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.14.2"
+      - key: AUTO_SEED  # the Neon database already holds all of India's data
+        value: "false"
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: DATABASE_URL
+        sync: false
+      - key: SITE_URL  # the Vercel address, used in password reset links
+        sync: false
+      - key: CORS_ORIGINS  # JSON list, e.g. ["https://eduniti.vercel.app"]
+        sync: false
+      - key: LLM_PROVIDERS
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GROQ_MODEL
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        sync: false
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: OPENROUTER_MODEL
+        sync: false
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_PORT
+        sync: false
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASSWORD
+        sync: false
+      - key: MAIL_FROM
+        sync: false
+      - key: GOOGLE_CLIENT_ID
+        sync: false

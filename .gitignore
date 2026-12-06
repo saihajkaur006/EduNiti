@@ -1,0 +1,39 @@
+# --- Secrets: never commit keys ---
+*.env
+.env
+.env.*
+!.env.example
+
+# --- Virtual environments ---
+.venv/
+.venv*/
+venv/
+myenv/
+env/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.tmp-pip/
+
+# --- Runtime data (regenerated when the app runs) ---
+*.db
+**/data/chroma/
+new/
+
+# --- OS / editor ---
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# --- AISHE raw exports (large; converted copies live in backend/data/india) ---
+backend/data/aishe/*.xlsx
+
+# --- Kept on this PC only, not published (old prototype, design mock-ups) ---
+legacy/
+preview/
+_archive/

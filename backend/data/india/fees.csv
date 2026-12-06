@@ -1,0 +1,29 @@
+# Yearly tuition for 2025-26 admissions (two semesters), from official fee documents. Other charges, hostel and mess are extra.
+# basis: official = read in this institute's own fee document; iit_rate = the IIT tuition of Rs 1,00,000 a semester,
+#   the same in the 2025-26 fee documents of IIT Delhi, IIT (BHU) and IIT Palakkad (and IIT (ISM) for 2026-27).
+# waiver income_waiver: no tuition for SC/ST/PwD or family income under Rs 1 lakh; one third for Rs 1-5 lakh (stated in each document).
+institution_id,name,programs,tuition_per_year_inr,basis,waiver,source_url,checked
+u-0701,"Indian Institute of Technology (Banaras Hindu University), Varanasi",^B\.(Tech|Arch),200000,official,income_waiver,https://iitbhu.ac.in/sites/default/files/institute/academics/fresher/doc/fee_structure_2025-26.pdf,2026-12-03
+u-0946,Indian Institute of Technology Bhilai,^B\.Tech,200000,iit_rate,income_waiver,https://home.iitd.ac.in/uploads/ug/25-26/Fee%20Structure_2025-26_UG%20Entry%20Students.pdf,2026-12-03
+u-0355,"Indian Institute of Technology, Bhubaneshwar",^B\.Tech,200000,iit_rate,income_waiver,https://home.iitd.ac.in/uploads/ug/25-26/Fee%20Structure_2025-26_UG%20Entry%20Students.pdf,2026-12-03
+u-0306,"Indian Institute of Technology, Bombay",^B\.Tech,200000,iit_rate,income_waiver,https://home.iitd.ac.in/uploads/ug/25-26/Fee%20Structure_2025-26_UG%20Entry%20Students.pdf,2026-12-03
+u-0100,"Indian Institute of Technology, Delhi",^B\.(Tech|Des),200000,official,income_waiver,https://home.iitd.ac.in/uploads/ug/25-26/Fee%20Structure_2025-26_UG%20Entry%20Students.pdf,2026-12-03
+u-0899,"Indian Institute of Technology, Dharwad",^B\.Tech,200000,iit_rate,income_waiver,https://home.iitd.ac.in/uploads/ug/25-26/Fee%20Structure_2025-26_UG%20Entry%20Students.pdf,2026-12-03
+u-0139,"Indian Institute of Technology, Gandhinagar",^B\.Tech,200000,iit_rate,income_waiver,https://home.iitd.ac.in/uploads/ug/25-26/Fee%20Structure_2025-26_UG%20Entry%20Students.pdf,2026-12-03
+u-0907,"Indian Institute of Technology, Goa",^B\.Tech,200000,iit_rate,income_waiver,https://home.iitd.ac.in/uploads/ug/25-26/Fee%20Structure_2025-26_UG%20Entry%20Students.pdf,2026-12-03
+u-0053,"Indian Institute of Technology, Guwahati",^B\.Tech,200000,iit_rate,income_waiver,https://home.iitd.ac.in/uploads/ug/25-26/Fee%20Structure_2025-26_UG%20Entry%20Students.pdf,2026-12-03
+u-0013,"Indian Institute of Technology, Hyderabad",^B\.Tech,200000,iit_rate,income_waiver,https://home.iitd.ac.in/uploads/ug/25-26/Fee%20Structure_2025-26_UG%20Entry%20Students.pdf,2026-12-03
+u-0205,"Indian Institute of Technology (Indian School of Mines), Dhanbad",^B\.Tech,200000,iit_rate,income_waiver,https://home.iitd.ac.in/uploads/ug/25-26/Fee%20Structure_2025-26_UG%20Entry%20Students.pdf,2026-12-03
+u-0273,"Indian Institute of Technology, Indore",^B\.Tech,200000,iit_rate,income_waiver,https://home.iitd.ac.in/uploads/ug/25-26/Fee%20Structure_2025-26_UG%20Entry%20Students.pdf,2026-12-03
+u-0906,Indian Institute of Technology Jammu,^B\.Tech,200000,iit_rate,income_waiver,https://home.iitd.ac.in/uploads/ug/25-26/Fee%20Structure_2025-26_UG%20Entry%20Students.pdf,2026-12-03
+u-0395,"Indian Institute of Technology, Jodhpur",^B\.Tech,200000,iit_rate,income_waiver,https://home.iitd.ac.in/uploads/ug/25-26/Fee%20Structure_2025-26_UG%20Entry%20Students.pdf,2026-12-03
+u-0517,"Indian Institute of Technology, Kanpur",^B\.Tech,200000,iit_rate,income_waiver,https://home.iitd.ac.in/uploads/ug/25-26/Fee%20Structure_2025-26_UG%20Entry%20Students.pdf,2026-12-03
+u-0573,"Indian Institute of Technology, Kharagpur",^B\.Tech,200000,iit_rate,income_waiver,https://home.iitd.ac.in/uploads/ug/25-26/Fee%20Structure_2025-26_UG%20Entry%20Students.pdf,2026-12-03
+u-0456,"Indian Institute of Technology, Madras",^B\.Tech,200000,iit_rate,income_waiver,https://home.iitd.ac.in/uploads/ug/25-26/Fee%20Structure_2025-26_UG%20Entry%20Students.pdf,2026-12-03
+u-0184,"Indian Institute of Technology, Mandi",^B\.Tech,200000,iit_rate,income_waiver,https://home.iitd.ac.in/uploads/ug/25-26/Fee%20Structure_2025-26_UG%20Entry%20Students.pdf,2026-12-03
+u-0878,"Indian Institute of Technology, Palakkad",^B\.Tech,200000,official,income_waiver,https://iitpkd.ac.in/sites/default/files/2025-07/f01d26f6-9095-43c7-bbbf-30bfbecf189f1.pdf,2026-12-03
+u-0064,"Indian Institute of Technology, Patna",^B\.Tech,200000,iit_rate,income_waiver,https://home.iitd.ac.in/uploads/ug/25-26/Fee%20Structure_2025-26_UG%20Entry%20Students.pdf,2026-12-03
+u-0560,"Indian Institute of Technology, Roorkee",^B\.Tech,200000,iit_rate,income_waiver,https://home.iitd.ac.in/uploads/ug/25-26/Fee%20Structure_2025-26_UG%20Entry%20Students.pdf,2026-12-03
+u-0378,"Indian Institute of Technology, Ropar",^B\.Tech,200000,iit_rate,income_waiver,https://home.iitd.ac.in/uploads/ug/25-26/Fee%20Structure_2025-26_UG%20Entry%20Students.pdf,2026-12-03
+u-0844,"Indian Institute of Technology, Tirupati",^B\.Tech,200000,iit_rate,income_waiver,https://home.iitd.ac.in/uploads/ug/25-26/Fee%20Structure_2025-26_UG%20Entry%20Students.pdf,2026-12-03
+u-0467,"National Institute of Technology, Tiruchirapalli",^B\.Tech,125000,official,income_waiver,https://www.nitt.edu/home/admissions/btech/B.Tech._Fee%20Structure_2025.pdf,2026-12-03

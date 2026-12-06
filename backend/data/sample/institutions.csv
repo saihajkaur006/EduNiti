@@ -1,0 +1,8 @@
+id,name,state_code,district_id,kind,ownership,website,source_id,is_sample,admits
+gdc-baramulla,Government Degree College Baramulla,JK,jk-baramulla,degree_college,government,,sample,true,all
+gcw-gandhinagar,Government College for Women Gandhi Nagar Jammu,JK,jk-jammu,degree_college,government,,sample,true,women
+gcet-jammu,Government College of Engineering and Technology Jammu,JK,jk-jammu,engineering_college,government,,sample,true,all
+gp-jammu,Government Polytechnic College Jammu,JK,jk-jammu,polytechnic,government,,sample,true,all
+dtu,Delhi Technological University,DL,dl-north-west,university,government,https://dtu.ac.in,sample,true,all
+srcc,Shri Ram College of Commerce,DL,dl-north,degree_college,government_aided,https://www.srcc.edu,sample,true,all
+hindu,Hindu College,DL,dl-north,degree_college,government_aided,https://hinducollege.ac.in,sample,true,all

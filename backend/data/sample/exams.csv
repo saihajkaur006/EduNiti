@@ -1,0 +1,10 @@
+id,name,conducting_body,level,streams,official_url,source_id,is_sample
+jee-main,JEE Main,National Testing Agency (NTA),after_12,science,https://jeemain.nta.nic.in,nta,false
+neet-ug,NEET (UG),National Testing Agency (NTA),after_12,science,https://neet.nta.nic.in,nta,false
+cuet-ug,CUET (UG),National Testing Agency (NTA),after_12,science;commerce;arts,https://cuet.nta.nic.in,nta,false
+ca-foundation,CA Foundation,Institute of Chartered Accountants of India,after_12,commerce;arts;science,https://www.icai.org,icai,false
+clat,CLAT (Common Law Admission Test),Consortium of National Law Universities,after_12,science;commerce;arts,https://consortiumofnlus.ac.in,nlu,false
+nda,NDA and NA Examination,Union Public Service Commission,after_12,science;commerce;arts,https://upsc.gov.in,upsc,false
+nid-dat,NID Design Aptitude Test (DAT),National Institute of Design,after_12,science;commerce;arts;vocational,https://admissions.nid.edu,nid,false
+uceed,UCEED (Undergraduate Common Entrance Exam for Design),IIT Bombay,after_12,science;commerce;arts,https://www.uceed.iitb.ac.in,uceed,false
+nata,NATA (National Aptitude Test in Architecture),Council of Architecture,after_12,science,https://www.nata.in,nata,false

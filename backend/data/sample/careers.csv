@@ -1,0 +1,86 @@
+id,name,riasec,streams,course_keywords,exam_ids,description,source_id,is_sample,onet_code,onet_title
+software-engineer,Software Engineer,ICR,science,Computer;Information Technology;Artificial Intelligence;BCA;B.Sc,jee-main;cuet-ug,"Designs and builds software, apps and websites.",onet,false,15-1252.00,Software Developers
+data-scientist,Data Scientist,ICA,science;commerce,Computer;B.Sc;Economics;Physics;Data Science;Artificial Intelligence;Statistics,jee-main;cuet-ug,Finds patterns in data to help organisations make decisions.,onet,false,15-2051.00,Data Scientists
+cyber-security-analyst,Cyber Security Analyst,CIR,science,Computer;Information Technology;Cyber,jee-main;cuet-ug,Protects computer systems and data from hackers and attacks.,onet,false,15-1212.00,Information Security Analysts
+web-developer,Web Developer,CIA,science;commerce,Computer;BCA;Information Technology,cuet-ug,Builds and maintains websites and web apps.,onet,false,15-1254.00,Web Developers
+ux-designer,UX / Interface Designer,IAC,science;commerce;arts,Design;Computer;Communication Design,uceed;nid-dat,Designs how apps and websites look and feel so they are easy to use.,onet,false,15-1255.00,Web and Digital Interface Designers
+civil-engineer,Civil Engineer,RIC,science,Civil,jee-main,"Plans and builds roads, bridges, buildings and water systems.",onet,false,17-2051.00,Civil Engineers
+mechanical-engineer,Mechanical Engineer,RIC,science,Mechanical,jee-main,"Designs machines, engines and manufacturing systems.",onet,false,17-2141.00,Mechanical Engineers
+electrical-engineer,Electrical Engineer,RIC,science,Electrical,jee-main,"Designs power systems, electrical equipment and wiring for buildings and industry.",onet,false,17-2071.00,Electrical Engineers
+electronics-engineer,Electronics Engineer,RIC,science,Electronics;Communication,jee-main,"Designs circuits, communication systems and electronic devices.",onet,false,17-2072.00,"Electronics Engineers, Except Computer"
+chemical-engineer,Chemical Engineer,RIC,science,Chemical,jee-main,"Turns raw materials into products like fuels, medicines and plastics at scale.",onet,false,17-2041.00,Chemical Engineers
+aerospace-engineer,Aerospace Engineer,IRC,science,Aeronautical;Aerospace,jee-main,"Designs and tests aircraft, satellites and rockets.",onet,false,17-2011.00,Aerospace Engineers
+biomedical-engineer,Biomedical Engineer,IRC,science,Biomedical;Biotechnology,jee-main,Builds medical devices and technology used in healthcare.,onet,false,17-2031.00,Bioengineers and Biomedical Engineers
+environmental-engineer,Environmental Engineer,IRC,science,Environmental,jee-main,"Solves pollution, waste and clean-water problems.",onet,false,17-2081.00,Environmental Engineers
+architect,Architect,RCA,science,Architecture;B.Arch,nata,"Designs buildings and spaces that are safe, useful and beautiful.",onet,false,17-1011.00,"Architects, Except Landscape and Naval"
+electrical-technician,Electrical Technician,RCI,vocational;science,Electrical,,Installs and repairs electrical wiring and equipment.,onet,false,47-2111.00,Electricians
+civil-site-supervisor,Civil Site Supervisor,RIC,vocational;science,Civil,,Supervises construction work on site and checks quality and safety.,onet,false,17-3022.00,Civil Engineering Technologists and Technicians
+mechanical-draughtsman,Mechanical Draughtsman,RCI,vocational;science,Mechanical,,"Draws technical plans for machines and parts, often with CAD software.",onet,false,17-3013.00,Mechanical Drafters
+automobile-technician,Automobile Technician,RCI,vocational;science,Automobile;Mechanical,,"Repairs and services cars, bikes and other vehicles.",onet,false,49-3023.00,Automotive Service Technicians and Mechanics
+doctor,Doctor (MBBS),SIC,science,MBBS,neet-ug,Studies medicine and biology to diagnose and treat illness and help people stay healthy.,onet,false,29-1215.00,Family Medicine Physicians
+dentist,Dentist,IRS,science,BDS;Dental,neet-ug,Treats teeth and gums and helps people keep healthy mouths.,onet,false,29-1021.00,"Dentists, General"
+nurse,Nurse,SCI,science,Nursing,,Gives medical care to patients in hospitals and clinics and works closely with doctors.,onet,false,29-1141.00,Registered Nurses
+pharmacist,Pharmacist,ISC,science,Pharmacy;Pharm,,Prepares and gives out medicines and explains how to use them safely.,onet,false,29-1051.00,Pharmacists
+physiotherapist,Physiotherapist,SIR,science,Physiotherapy;BPT,,"Helps people recover movement after injury, illness or surgery.",onet,false,29-1123.00,Physical Therapists
+medical-lab-technologist,Medical Lab Technologist,IRC,science,Medical Lab;MLT;Laboratory,,Runs tests on blood and samples that help doctors diagnose disease.,onet,false,29-2011.00,Medical and Clinical Laboratory Technologists
+radiology-technologist,Radiology Technologist,RCI,science,Radiology;Imaging;X-Ray,,"Takes X-rays, scans and other medical images.",onet,false,29-2034.00,Radiologic Technologists and Technicians
+optometrist,Optometrist,ISR,science,Optometry,,Tests eyesight and prescribes glasses and lenses.,onet,false,29-1041.00,Optometrists
+dietitian,Dietitian / Nutritionist,SIE,science,Nutrition;Dietetics;Food,,Plans healthy diets for patients and the public.,onet,false,29-1031.00,Dietitians and Nutritionists
+veterinarian,Veterinarian,IRC,science,Veterinary;B.V.Sc,neet-ug,"Treats and cares for animals, from pets to farm animals.",onet,false,29-1131.00,Veterinarians
+psychologist,Psychologist,SIC,arts;science,Psychology;B.A.,cuet-ug,Helps people understand their thoughts and feelings.,onet,false,19-3033.00,Clinical and Counseling Psychologists
+counsellor,Career / School Counsellor,SCE,arts;science;commerce,Psychology;B.A.,cuet-ug,"Guides students on studies, careers and personal problems.",onet,false,21-1012.00,"Educational, Guidance, and Career Counselors and Advisors"
+research-scientist,Research Scientist (Physics),IRC,science,B.Sc;Physics,cuet-ug,Studies how the physical world works through experiments and theory.,onet,false,19-2012.00,Physicists
+chemist,Chemist,IRC,science,Chemistry,cuet-ug,"Studies substances and creates new materials, medicines and products.",onet,false,19-2031.00,Chemists
+biotechnologist,Biotechnologist,IRC,science,Biotechnology;Biochemistry;Microbiology;Biology,cuet-ug,"Uses living cells and biology to develop medicines, crops and products.",onet,false,19-1021.00,Biochemists and Biophysicists
+microbiologist,Microbiologist,IRC,science,Microbiology;Biology,cuet-ug,"Studies bacteria, viruses and other microbes.",onet,false,19-1022.00,Microbiologists
+statistician,Statistician,ICR,science;commerce,Statistics;Mathematics,cuet-ug,Collects and analyses numbers to answer questions and make predictions.,onet,false,15-2041.00,Statisticians
+actuary,Actuary,CIE,science;commerce,Statistics;Mathematics;Actuarial,,"Uses maths and statistics to measure financial risk, mainly for insurance.",onet,false,15-2011.00,Actuaries
+environmental-scientist,Environmental Scientist,IRC,science,Environmental;Environment,cuet-ug,Studies the environment and finds ways to protect it.,onet,false,19-2041.00,"Environmental Scientists and Specialists, Including Health"
+geologist,Geologist,IRC,science,Geology,cuet-ug,"Studies rocks, minerals, earthquakes and the Earth's history.",onet,false,19-2042.00,"Geoscientists, Except Hydrologists and Geographers"
+agriculture-officer,Agriculture Officer,IRC,science,Agriculture;Agri,cuet-ug,Helps farmers grow better crops and use land and water well.,onet,false,19-1013.00,Soil and Plant Scientists
+farm-manager,Farm Manager,ERC,science;vocational,Agriculture;Agri,cuet-ug,Runs a farm or agricultural business.,onet,false,11-9013.00,"Farmers, Ranchers, and Other Agricultural Managers"
+forest-officer,Forest Officer,RIC,science,Forestry;Agriculture,cuet-ug,Protects and manages forests and wildlife.,onet,false,19-1032.00,Foresters
+food-technologist,Food Technologist,IRC,science,Food Technology;Food,cuet-ug,Develops and tests food products so they are safe and tasty.,onet,false,19-1012.00,Food Scientists and Technologists
+chartered-accountant,Chartered Accountant,CEI,commerce;arts;science,B.Com,ca-foundation,"Audits accounts, handles tax and advises businesses on money and finance.",onet,false,13-2011.00,Accountants and Auditors
+financial-analyst,Financial Analyst,CEI,commerce;science,B.Com;Economics,cuet-ug,"Studies markets, companies and finance to guide investment decisions.",onet,false,13-2051.00,Financial and Investment Analysts
+bank-officer,Bank Officer,CES,commerce;arts;science,B.Com;B.A.;B.Sc,cuet-ug,"Manages customer accounts, loans and services at a bank.",onet,false,13-2072.00,Loan Officers
+company-secretary,Company Secretary,CEI,commerce;arts,B.Com;Law,,Makes sure a company follows the law and its rules.,onet,false,13-1041.00,Compliance Officers
+economist,Economist,ICE,arts;commerce,Economics,cuet-ug,"Studies how money, trade and resources work in society.",onet,false,19-3011.00,Economists
+entrepreneur,Entrepreneur,ECS,commerce;arts;science;vocational,B.Com;BBA;Business,,Starts and runs their own business.,onet,false,11-1021.00,General and Operations Managers
+marketing-manager,Marketing Manager,ECI,commerce;arts,B.Com;BBA;Economics;Marketing,cuet-ug,Plans how products are advertised and sold.,onet,false,11-2021.00,Marketing Managers
+hr-manager,HR Manager,ECS,commerce;arts;science,BBA;Business;Psychology,cuet-ug,Hires people and looks after staff in an organisation.,onet,false,11-3121.00,Human Resources Managers
+logistics-manager,Logistics / Supply Chain Manager,CEI,commerce;science,BBA;Logistics;Business,cuet-ug,Plans how goods move from factories to customers.,onet,false,13-1081.00,Logisticians
+digital-marketer,Digital Marketer,ECI,commerce;arts;science,BBA;Marketing;Mass Communication;Computer,cuet-ug,"Promotes brands online through search, social media and ads.",onet,false,13-1161.01,Search Marketing Strategists
+event-manager,Event Manager,ECS,commerce;arts,BBA;Event;Hospitality,,"Plans and runs weddings, conferences and other events.",onet,false,13-1121.00,"Meeting, Convention, and Event Planners"
+lawyer,Lawyer,ECI,arts;commerce;science,LLB;Law;LL.B,clat,Advises people and companies on the law and represents them in court.,onet,false,23-1011.00,Lawyers
+civil-services,Civil Services Officer (IAS/IPS),ECS,arts;commerce;science,B.A.;B.Sc;B.Com,cuet-ug,Runs government departments and districts after the UPSC exam.,onet,false,11-1011.00,Chief Executives
+police-officer,Police Officer,RCE,arts;commerce;science,B.A.;B.Sc;B.Com,,Keeps people safe and enforces the law.,onet,false,33-3051.00,Police and Sheriff's Patrol Officers
+defence-officer,Defence Officer,RES,science;arts;commerce,B.Sc;B.A.,nda,"Leads teams in the Army, Navy or Air Force.",sample,true,55-1019.00,"Military Officer Special and Tactical Operations Leaders, All Other"
+teacher,Teacher,SAC,arts;science;commerce,B.A.;B.Sc;B.Com,cuet-ug,Teaches school students and helps them learn and grow.,onet,false,25-2031.00,"Secondary School Teachers, Except Special and Career/Technical Education"
+special-educator,Special Educator,SIA,arts;science,Special Education;Psychology,,Teaches children with disabilities or learning difficulties.,onet,false,25-2058.00,"Special Education Teachers, Secondary School"
+librarian,Librarian,CSI,arts;science;commerce,Library,,"Manages books, information and digital resources for readers.",onet,false,25-4022.00,Librarians and Media Collections Specialists
+social-worker,Social Worker,SCI,arts,B.A.;Social Work,cuet-ug,Helps people and communities facing hardship.,onet,false,21-1021.00,"Child, Family, and School Social Workers"
+journalist,Journalist,AIE,arts;commerce;science,B.A.;Journalism;English;History;Mass Communication,cuet-ug,"Finds, checks and reports news for newspapers, TV and online media.",onet,false,27-3023.00,"News Analysts, Reporters, and Journalists"
+content-writer,Writer / Content Writer,AEC,arts;commerce;science,English;B.A.;Journalism,cuet-ug,"Writes articles, stories and content for books, brands and websites.",onet,false,27-3043.00,Writers and Authors
+translator,Translator / Interpreter,CAS,arts,English;Hindi;French;German;Language,cuet-ug,Translates writing or speech from one language to another.,onet,false,27-3091.00,Interpreters and Translators
+graphic-designer,Graphic Designer,ACE,arts;commerce;science;vocational,Design;Fine Arts;Visual Arts,nid-dat;uceed,"Creates visual designs for brands, ads and digital media.",onet,false,27-1024.00,Graphic Designers
+fashion-designer,Fashion Designer,ARE,arts;commerce;science;vocational,Fashion;Design;Apparel,nid-dat,"Designs clothes, shoes and accessories.",onet,false,27-1022.00,Fashion Designers
+interior-designer,Interior Designer,ARC,arts;commerce;science;vocational,Interior;Design,nid-dat;uceed,"Designs the inside of homes, offices and shops.",onet,false,27-1025.00,Interior Designers
+animator,Animator / VFX Artist,ARC,arts;commerce;science;vocational,Animation;Design;Multimedia;Fine Arts,nid-dat;uceed,"Creates animation and visual effects for films, games and ads.",onet,false,27-1014.00,Special Effects Artists and Animators
+photographer,Photographer,RAC,arts;commerce;science;vocational,Photography;Fine Arts;Mass Communication,,"Takes photographs for news, events, brands and art.",onet,false,27-4021.00,Photographers
+film-editor,Film and Video Editor,ACR,arts;commerce;science;vocational,Film;Mass Communication;Media,,Edits film and video into finished stories.,onet,false,27-4032.00,Film and Video Editors
+musician,Musician / Singer,AES,arts,Music;B.Mus,,"Performs, composes or teaches music.",onet,false,27-2042.00,Musicians and Singers
+actor,Actor / Theatre Artist,ASE,arts,Theatre;Drama;Performing Arts,,"Performs in theatre, films, TV and online shows.",onet,false,27-2011.00,Actors
+historian,Historian,ICA,arts,History;Archaeology,cuet-ug,Researches and writes about the past.,onet,false,19-3093.00,Historians
+archaeologist,Archaeologist / Anthropologist,IAR,arts,Archaeology;Anthropology;History,cuet-ug,"Studies past human life through sites, objects and cultures.",onet,false,19-3091.00,Anthropologists and Archeologists
+geographer,Geographer,IRA,arts;science,Geography,cuet-ug,"Studies places, people and how they interact with land and climate.",onet,false,19-3092.00,Geographers
+political-scientist,Political Scientist,IAE,arts,Political Science;Politics,cuet-ug,"Studies governments, politics and public policy.",onet,false,19-3094.00,Political Scientists
+sociologist,Sociologist,ISA,arts,Sociology,cuet-ug,"Studies society, groups and social problems.",onet,false,19-3041.00,Sociologists
+hotel-manager,Hotel Manager,ECS,arts;commerce;science;vocational,Hotel;Hospitality,,Runs hotels and makes sure guests are well looked after.,onet,false,11-9081.00,Lodging Managers
+chef,Chef,ERC,vocational;arts;commerce;science,Hotel;Catering;Culinary,,Plans menus and cooks in restaurants and hotels.,onet,false,35-1011.00,Chefs and Head Cooks
+travel-consultant,Travel and Tourism Consultant,ECS,arts;commerce;science;vocational,Tourism;Travel,,Plans trips and holidays for travellers.,onet,false,41-3041.00,Travel Agents
+pilot,Pilot,RCE,science,Aviation;Pilot;Physics,,Flies aircraft carrying passengers or cargo.,onet,false,53-2011.00,"Airline Pilots, Copilots, and Flight Engineers"
+air-traffic-controller,Air Traffic Controller,CRE,science,Aviation;Physics;Engineering,,Guides aircraft safely on the ground and in the air.,onet,false,53-2021.00,Air Traffic Controllers
+merchant-navy-officer,Merchant Navy Officer,RCE,science,Nautical;Marine,,Navigates and runs ships that carry cargo around the world.,onet,false,53-5021.00,"Captains, Mates, and Pilots of Water Vessels"
+sports-coach,Sports Coach,SER,arts;commerce;science;vocational,Physical Education;B.P.E.;Sports,,Trains athletes and teams to perform better.,onet,false,27-2022.00,Coaches and Scouts
+fitness-trainer,Fitness Trainer / Yoga Instructor,SRE,arts;commerce;science;vocational,Physical Education;Sports;Yoga,,Leads exercise and yoga sessions and helps people get fit.,onet,false,39-9031.00,Exercise Trainers and Group Fitness Instructors

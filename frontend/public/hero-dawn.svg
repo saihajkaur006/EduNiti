@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1200" preserveAspectRatio="xMidYMid slice">
+  <!-- EduNiti original artwork: a student climbing glowing steps towards dawn. Made for EduNiti, no third-party content. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1026"/>
+      <stop offset=".45" stop-color="#1c1d4a"/>
+      <stop offset=".75" stop-color="#5a2f52"/>
+      <stop offset="1" stop-color="#b8563f"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="1510" cy="170" r="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFE2A8" stop-opacity=".95"/>
+      <stop offset=".18" stop-color="#FFB347" stop-opacity=".75"/>
+      <stop offset=".5" stop-color="#FF8A3D" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#FF5E5B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFB347" stop-opacity="0"/>
+      <stop offset=".6" stop-color="#FFB347" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#FFE2A8" stop-opacity=".35"/>
+    </linearGradient>
+    <linearGradient id="tread" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a2a3e"/>
+      <stop offset="1" stop-color="#1a1530"/>
+    </linearGradient>
+    <linearGradient id="riser" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#120f26"/>
+      <stop offset="1" stop-color="#231a36"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFD38A" stop-opacity=".95"/>
+      <stop offset=".4" stop-color="#FF9F4A" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#FF8A3D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d0b1c"/>
+      <stop offset=".8" stop-color="#1b1430"/>
+      <stop offset="1" stop-color="#FF9F4A"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="blur6"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+
+  <!-- sky, dawn light and a beam along the stairs -->
+  <rect width="1800" height="1200" fill="url(#sky)"/>
+  <rect width="1800" height="1200" fill="url(#sun)"/>
+  <g fill="#fff">
+    <circle cx="140" cy="90" r="2"/><circle cx="320" cy="60" r="1.5"/><circle cx="510" cy="140" r="2"/>
+    <circle cx="700" cy="70" r="1.4"/><circle cx="880" cy="160" r="1.8"/><circle cx="240" cy="230" r="1.2"/>
+    <circle cx="1040" cy="90" r="1.3"/><circle cx="420" cy="300" r="1.4"/><circle cx="60" cy="380" r="1.6"/>
+  </g>
+  <!-- clouds -->
+  <g filter="url(#soft)" opacity=".55">
+    <ellipse cx="260" cy="760" rx="380" ry="90" fill="#3b2c5a"/>
+    <ellipse cx="620" cy="840" rx="420" ry="80" fill="#4a2f55"/>
+    <ellipse cx="1220" cy="430" rx="360" ry="60" fill="#d27552" opacity=".6"/>
+    <ellipse cx="1480" cy="520" rx="300" ry="50" fill="#a84f4d" opacity=".55"/>
+  </g>
+  <polygon points="160,1200 1800,0 1800,260 520,1200" fill="url(#beam)"/>
+
+  <!-- the staircase: 14 steps rising to the light -->
+  <g id="stairs">
+    <path d="M70 1200 L70 1110 L170 1110 L170 1040 L270 1040 L270 970 L370 970 L370 900 L470 900 L470 830 L570 830 L570 760 L670 760 L670 690 L770 690 L770 620 L870 620 L870 550 L970 550 L970 480 L1070 480 L1070 410 L1170 410 L1170 340 L1270 340 L1270 270 L1370 270 L1370 1200 Z" fill="url(#riser)"/>
+    <g fill="url(#tread)">
+      <rect x="70" y="1102" width="118" height="12" rx="3"/><rect x="170" y="1032" width="118" height="12" rx="3"/>
+      <rect x="270" y="962" width="118" height="12" rx="3"/><rect x="370" y="892" width="118" height="12" rx="3"/>
+      <rect x="470" y="822" width="118" height="12" rx="3"/><rect x="570" y="752" width="118" height="12" rx="3"/>
+      <rect x="670" y="682" width="118" height="12" rx="3"/><rect x="770" y="612" width="118" height="12" rx="3"/>
+      <rect x="870" y="542" width="118" height="12" rx="3"/><rect x="970" y="472" width="118" height="12" rx="3"/>
+      <rect x="1070" y="402" width="118" height="12" rx="3"/><rect x="1170" y="332" width="118" height="12" rx="3"/>
+      <rect x="1270" y="262" width="118" height="12" rx="3"/>
+    </g>
+    <!-- glowing step edges, brighter towards the top -->
+    <g stroke="#FFB347" stroke-linecap="round">
+      <line x1="76" y1="1103" x2="180" y2="1103" stroke-width="3" opacity=".35"/>
+      <line x1="176" y1="1033" x2="280" y2="1033" stroke-width="3" opacity=".4"/>
+      <line x1="276" y1="963" x2="380" y2="963" stroke-width="3" opacity=".45"/>
+      <line x1="376" y1="893" x2="480" y2="893" stroke-width="3" opacity=".5"/>
+      <line x1="476" y1="823" x2="580" y2="823" stroke-width="3" opacity=".55"/>
+      <line x1="576" y1="753" x2="680" y2="753" stroke-width="3" opacity=".6"/>
+      <line x1="676" y1="683" x2="780" y2="683" stroke-width="3" opacity=".65"/>
+      <line x1="776" y1="613" x2="880" y2="613" stroke-width="3" opacity=".7"/>
+      <line x1="876" y1="543" x2="980" y2="543" stroke-width="3" opacity=".75"/>
+      <line x1="976" y1="473" x2="1080" y2="473" stroke-width="3" opacity=".8"/>
+      <line x1="1076" y1="403" x2="1180" y2="403" stroke-width="3" opacity=".85"/>
+      <line x1="1176" y1="333" x2="1280" y2="333" stroke-width="3" opacity=".9"/>
+      <line x1="1276" y1="263" x2="1380" y2="263" stroke-width="3" opacity=".95"/>
+    </g>
+    <g>
+      <ellipse cx="128" cy="1100" rx="44" ry="10" fill="url(#glow)"/><ellipse cx="428" cy="890" rx="44" ry="10" fill="url(#glow)"/>
+      <ellipse cx="728" cy="680" rx="46" ry="11" fill="url(#glow)"/><ellipse cx="1028" cy="470" rx="48" ry="12" fill="url(#glow)"/>
+      <ellipse cx="1328" cy="260" rx="56" ry="14" fill="url(#glow)"/>
+    </g>
+  </g>
+  <!-- a doorway of light at the top -->
+  <g>
+    <rect x="1392" y="70" width="150" height="200" rx="75" fill="#FFE2A8" opacity=".9" filter="url(#blur6)"/>
+    <rect x="1410" y="92" width="114" height="178" rx="57" fill="#FFF3D6"/>
+  </g>
+
+  <!-- the student: silhouette with backpack, stepping up -->
+  <g id="student" transform="translate(480 436)">
+    <!-- back leg on the lower step -->
+    <path d="M58 250 L50 330 L46 378 L64 378 L74 334 L86 262 Z" fill="url(#rim)"/>
+    <path d="M40 374 L72 374 L76 386 L36 386 Z" fill="#0d0b1c"/>
+    <!-- front leg lifted to the next step -->
+    <path d="M92 252 L128 296 L150 300 L146 318 L120 316 L82 274 Z" fill="url(#rim)"/>
+    <path d="M140 300 L176 300 L178 314 L140 316 Z" fill="#0d0b1c"/>
+    <!-- body -->
+    <path d="M52 132 C48 160 46 210 54 262 L100 262 C108 214 106 164 98 134 C92 118 62 116 52 132 Z" fill="url(#rim)"/>
+    <!-- backpack -->
+    <path d="M20 140 C14 160 14 212 22 236 L56 238 L58 140 C46 132 28 132 20 140 Z" fill="#1a1530"/>
+    <path d="M22 160 L54 160" stroke="#FF9F4A" stroke-width="3" opacity=".7"/>
+    <!-- arms: one swinging back, one forward -->
+    <path d="M62 140 C46 168 40 196 36 224 L48 228 C54 202 62 178 76 154 Z" fill="#14102a"/>
+    <path d="M92 140 C112 160 126 178 134 200 L124 206 C114 190 100 174 84 160 Z" fill="url(#rim)"/>
+    <!-- head and hair -->
+    <circle cx="78" cy="100" r="28" fill="url(#rim)"/>
+    <path d="M52 92 C54 68 96 62 104 88 C92 80 70 80 52 92 Z" fill="#0d0b1c"/>
+    <!-- rim light on the side facing the dawn -->
+    <path d="M104 96 C108 112 104 124 96 130" stroke="#FFC67A" stroke-width="3" fill="none" opacity=".8"/>
+    <path d="M100 140 C108 170 108 214 100 258" stroke="#FFB347" stroke-width="3" fill="none" opacity=".6"/>
+  </g>
+</svg>

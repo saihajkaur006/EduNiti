@@ -1,0 +1,109 @@
+[
+  {"id": "sci-cs-boy-up", "about": "Class 12 science, loves computers and maths, Agra",
+   "profile": {"class_level": "12", "state": "UP", "district": "Agra", "current_stream": "science", "gender": "male",
+               "interests": ["computers", "coding", "maths"], "aptitude": {"analytical": 9, "creative": 4, "people": 3, "practical": 7}},
+   "expect_careers_any": ["software-engineer", "data-scientist"]},
+
+  {"id": "sci-bio-girl-ker", "about": "Class 12 science, biology, wants to help people, Kerala",
+   "profile": {"class_level": "12", "state": "KL", "district": "Ernakulam", "current_stream": "science", "gender": "female",
+               "interests": ["biology", "medicine", "helping people"], "aptitude": {"analytical": 7, "creative": 3, "people": 9, "practical": 6}},
+   "expect_careers_any": ["doctor", "nurse", "psychologist"]},
+
+  {"id": "sci-build-boy-raj", "about": "Class 12 science, likes building things, Jaipur",
+   "profile": {"class_level": "12", "state": "RJ", "district": "Jaipur", "current_stream": "science", "gender": "male",
+               "interests": ["construction", "machines"], "aptitude": {"analytical": 7, "creative": 5, "people": 3, "practical": 10}},
+   "expect_careers_any": ["civil-engineer", "mechanical-engineer"]},
+
+  {"id": "sci-research-girl-wb", "about": "Class 12 science, physics and research, Kolkata",
+   "profile": {"class_level": "12", "state": "WB", "district": "Kolkata", "current_stream": "science", "gender": "female",
+               "interests": ["physics", "research", "experiments"], "aptitude": {"analytical": 10, "creative": 6, "people": 3, "practical": 5}},
+   "expect_careers_any": ["research-scientist", "data-scientist"]},
+
+  {"id": "sci-farm-boy-pb", "about": "Class 12 science, farming family, Ludhiana",
+   "profile": {"class_level": "12", "state": "PB", "district": "Ludhiana", "current_stream": "science", "gender": "male",
+               "interests": ["agriculture", "farming", "plants"], "aptitude": {"analytical": 6, "creative": 3, "people": 5, "practical": 9}},
+   "expect_careers_any": ["agriculture-officer"]},
+
+  {"id": "com-finance-girl-mh", "about": "Class 12 commerce, accounts and finance, Mumbai",
+   "profile": {"class_level": "12", "state": "MH", "district": "Mumbai", "current_stream": "commerce", "gender": "female",
+               "interests": ["accounts", "finance", "tax"], "aptitude": {"analytical": 8, "creative": 3, "people": 5, "practical": 5}},
+   "expect_careers_any": ["chartered-accountant", "financial-analyst"]},
+
+  {"id": "com-business-boy-guj", "about": "Class 12 commerce, wants own business, Ahmedabad",
+   "profile": {"class_level": "12", "state": "GJ", "district": "Ahmedabad", "current_stream": "commerce", "gender": "male",
+               "interests": ["business", "marketing", "startups"], "aptitude": {"analytical": 6, "creative": 7, "people": 9, "practical": 6}},
+   "expect_careers_any": ["entrepreneur", "marketing-manager"]},
+
+  {"id": "com-bank-sc-girl-bih", "about": "Class 12 commerce, SC, low income, Patna",
+   "profile": {"class_level": "12", "state": "BR", "district": "Patna", "current_stream": "commerce", "gender": "female",
+               "interests": ["banking", "accounts"], "aptitude": {"analytical": 7, "creative": 3, "people": 6, "practical": 5},
+               "category": "sc", "family_income_inr": 120000},
+   "expect_careers_any": ["bank-officer", "chartered-accountant", "financial-analyst"],
+   "expect_scholarships": ["post-matric-sc"]},
+
+  {"id": "arts-writing-boy-pb", "about": "Class 12 arts, writing and history, Patiala",
+   "profile": {"class_level": "12", "state": "PB", "district": "Patiala", "current_stream": "arts", "gender": "male",
+               "interests": ["writing", "history", "news"], "aptitude": {"analytical": 5, "creative": 8, "people": 7, "practical": 3}},
+   "expect_careers_any": ["journalist", "historian"]},
+
+  {"id": "arts-law-girl-dl", "about": "Class 12 arts, debating and law, Delhi",
+   "profile": {"class_level": "12", "state": "DL", "district": "South Delhi", "current_stream": "arts", "gender": "female",
+               "interests": ["law", "debating", "justice"], "aptitude": {"analytical": 8, "creative": 5, "people": 8, "practical": 3}},
+   "expect_careers_any": ["lawyer", "civil-services"]},
+
+  {"id": "arts-ias-boy-jk", "about": "Class 12 arts, public service, Srinagar",
+   "profile": {"class_level": "12", "state": "JK", "district": "Srinagar", "current_stream": "arts", "gender": "male",
+               "interests": ["public service", "politics", "history"], "aptitude": {"analytical": 7, "creative": 4, "people": 8, "practical": 4}},
+   "expect_careers_any": ["civil-services", "teacher", "historian"],
+   "expect_scholarships": ["pmsss"]},
+
+  {"id": "arts-design-girl-ka", "about": "Class 12 arts, drawing and design, Bengaluru",
+   "profile": {"class_level": "12", "state": "KA", "district": "Bengaluru Urban", "current_stream": "arts", "gender": "female",
+               "interests": ["drawing", "design", "art"], "aptitude": {"analytical": 4, "creative": 10, "people": 5, "practical": 6}},
+   "expect_careers_any": ["graphic-designer"]},
+
+  {"id": "arts-social-st-boy-od", "about": "Class 12 arts, ST, wants to help community, Odisha",
+   "profile": {"class_level": "12", "state": "OD", "district": "Koraput", "current_stream": "arts", "gender": "male",
+               "interests": ["social work", "community", "teaching"], "aptitude": {"analytical": 5, "creative": 4, "people": 10, "practical": 5},
+               "category": "st", "family_income_inr": 90000},
+   "expect_careers_any": ["social-worker", "teacher"],
+   "expect_scholarships": ["post-matric-st"]},
+
+  {"id": "sci-girl-tech-obc-ts", "about": "Class 12 science, OBC girl, wants engineering, Hyderabad",
+   "profile": {"class_level": "12", "state": "TS", "district": "Hyderabad", "current_stream": "science", "gender": "female",
+               "interests": ["computers", "electronics"], "aptitude": {"analytical": 8, "creative": 5, "people": 4, "practical": 8},
+               "category": "obc", "family_income_inr": 200000},
+   "expect_careers_any": ["software-engineer", "data-scientist", "civil-engineer", "mechanical-engineer"],
+   "expect_scholarships": ["pm-yasasvi-post-matric", "pragati-girls"]},
+
+  {"id": "sci-rich-boy-tn", "about": "Class 12 science, high family income, Chennai",
+   "profile": {"class_level": "12", "state": "TN", "district": "Chennai", "current_stream": "science", "gender": "male",
+               "interests": ["computers"], "aptitude": {"analytical": 8, "creative": 5, "people": 4, "practical": 6},
+               "family_income_inr": 2500000},
+   "expect_careers_any": ["software-engineer", "data-scientist"],
+   "forbid_scholarships": ["central-sector-scheme", "pragati-girls"]},
+
+  {"id": "voc-hotel-boy-hp", "about": "Class 12 vocational, hospitality, Himachal",
+   "profile": {"class_level": "12", "state": "HP", "district": "Kangra", "current_stream": "vocational", "gender": "male",
+               "interests": ["hotels", "cooking", "travel"], "aptitude": {"analytical": 4, "creative": 6, "people": 9, "practical": 8}},
+   "expect_careers_any": ["hotel-manager", "entrepreneur", "electrical-technician"]},
+
+  {"id": "c10-tech-boy-mh", "about": "Class 10, hands-on, wants a diploma, Pune",
+   "profile": {"class_level": "10", "state": "MH", "district": "Pune", "gender": "male",
+               "interests": ["machines", "electricity"], "aptitude": {"analytical": 6, "creative": 4, "people": 3, "practical": 10}},
+   "expect_careers_any": ["electrical-technician", "mechanical-draughtsman", "civil-site-supervisor", "mechanical-engineer", "civil-engineer"]},
+
+  {"id": "c10-care-girl-as", "about": "Class 10, caring, Assam",
+   "profile": {"class_level": "10", "state": "AS", "district": "Kamrup Metro", "gender": "female",
+               "interests": ["helping people", "health"], "aptitude": {"analytical": 5, "creative": 4, "people": 9, "practical": 6}},
+   "expect_careers_any": ["nurse", "doctor", "social-worker", "teacher", "psychologist", "physiotherapist", "dietitian", "counsellor"]},
+
+  {"id": "c10-unsure-mp", "about": "Class 10, not sure yet, no gender given, Bhopal",
+   "profile": {"class_level": "10", "state": "MP", "district": "Bhopal",
+               "interests": [], "aptitude": {"analytical": 5, "creative": 5, "people": 5, "practical": 5}}},
+
+  {"id": "sci-hindi-girl-up", "about": "Class 12 science, wants advice in Hindi, Lucknow",
+   "profile": {"class_level": "12", "state": "UP", "district": "Lucknow", "current_stream": "science", "gender": "female",
+               "language": "hi", "interests": ["biology", "teaching"], "aptitude": {"analytical": 6, "creative": 5, "people": 8, "practical": 5}},
+   "expect_careers_any": ["doctor", "nurse", "teacher", "research-scientist", "psychologist"]}
+]

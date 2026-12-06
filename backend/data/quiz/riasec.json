@@ -1,0 +1,226 @@
+{
+  "instructions": "Read each sentence and choose how much it sounds like you. There are no right or wrong answers.",
+  "scale": {
+    "1": "Strongly disagree",
+    "2": "Disagree",
+    "3": "Not sure",
+    "4": "Agree",
+    "5": "Strongly agree"
+  },
+  "types": {
+    "R": {
+      "name": "Realistic",
+      "description": "Practical and hands-on: tools, machines, building and fixing things, working outdoors."
+    },
+    "I": {
+      "name": "Investigative",
+      "description": "A curious thinker: science, maths, research and solving hard problems."
+    },
+    "A": {
+      "name": "Artistic",
+      "description": "Creative: art, design, writing, music and new ideas."
+    },
+    "S": {
+      "name": "Social",
+      "description": "A helper: teaching, caring, counselling and working with people."
+    },
+    "E": {
+      "name": "Enterprising",
+      "description": "A leader: persuading, managing, selling and starting new things."
+    },
+    "C": {
+      "name": "Conventional",
+      "description": "An organiser: numbers, records, clear rules and careful detail."
+    }
+  },
+  "questions": [
+    {
+      "id": "q01",
+      "type": "R",
+      "text": "I like fixing or putting together things like a bicycle, a fan or a phone charger.",
+      "text_hi": "मुझे साइकिल, पंखा या फ़ोन चार्जर जैसी चीज़ें ठीक करना या जोड़ना पसंद है।"
+    },
+    {
+      "id": "q02",
+      "type": "I",
+      "text": "I enjoy solving tricky maths or science problems.",
+      "text_hi": "मुझे गणित या विज्ञान के कठिन सवाल हल करना पसंद है।"
+    },
+    {
+      "id": "q03",
+      "type": "A",
+      "text": "I enjoy drawing, painting or designing things.",
+      "text_hi": "मुझे ड्रॉइंग, पेंटिंग या चीज़ें डिज़ाइन करना पसंद है।"
+    },
+    {
+      "id": "q04",
+      "type": "S",
+      "text": "I enjoy helping classmates understand a topic.",
+      "text_hi": "मुझे सहपाठियों को कोई विषय समझाने में मदद करना पसंद है।"
+    },
+    {
+      "id": "q05",
+      "type": "E",
+      "text": "I like leading a group or being the class representative.",
+      "text_hi": "मुझे किसी समूह का नेतृत्व करना या कक्षा प्रतिनिधि बनना पसंद है।"
+    },
+    {
+      "id": "q06",
+      "type": "C",
+      "text": "I like keeping my notes, files and things well organised.",
+      "text_hi": "मुझे अपने नोट्स, फ़ाइलें और चीज़ें व्यवस्थित रखना पसंद है।"
+    },
+    {
+      "id": "q07",
+      "type": "R",
+      "text": "I would enjoy working with tools, machines or electrical wiring.",
+      "text_hi": "मुझे औज़ारों, मशीनों या बिजली की वायरिंग के साथ काम करना अच्छा लगेगा।"
+    },
+    {
+      "id": "q08",
+      "type": "I",
+      "text": "I like doing experiments to find out why something happens.",
+      "text_hi": "मुझे यह जानने के लिए प्रयोग करना पसंद है कि कुछ क्यों होता है।"
+    },
+    {
+      "id": "q09",
+      "type": "A",
+      "text": "I like writing stories, poems or blog posts.",
+      "text_hi": "मुझे कहानियाँ, कविताएँ या ब्लॉग लिखना पसंद है।"
+    },
+    {
+      "id": "q10",
+      "type": "S",
+      "text": "I like listening to people and helping them with their problems.",
+      "text_hi": "मुझे लोगों की बात सुनना और उनकी समस्याओं में मदद करना पसंद है।"
+    },
+    {
+      "id": "q11",
+      "type": "E",
+      "text": "I enjoy convincing people to agree with my ideas.",
+      "text_hi": "मुझे लोगों को अपने विचारों से सहमत कराना अच्छा लगता है।"
+    },
+    {
+      "id": "q12",
+      "type": "C",
+      "text": "I enjoy working with numbers, accounts or spreadsheets.",
+      "text_hi": "मुझे संख्याओं, हिसाब-किताब या स्प्रेडशीट के साथ काम करना पसंद है।"
+    },
+    {
+      "id": "q13",
+      "type": "R",
+      "text": "I prefer working outdoors, for example on a farm, a building site or in the field.",
+      "text_hi": "मुझे बाहर काम करना पसंद है, जैसे खेत, निर्माण स्थल या फ़ील्ड में।"
+    },
+    {
+      "id": "q14",
+      "type": "I",
+      "text": "I often read or watch videos about space, the human body or new technology.",
+      "text_hi": "मैं अक्सर अंतरिक्ष, मानव शरीर या नई तकनीक के बारे में पढ़ता/पढ़ती या वीडियो देखता/देखती हूँ।"
+    },
+    {
+      "id": "q15",
+      "type": "A",
+      "text": "I enjoy music, dance, theatre or acting.",
+      "text_hi": "मुझे संगीत, नृत्य, नाटक या अभिनय पसंद है।"
+    },
+    {
+      "id": "q16",
+      "type": "S",
+      "text": "I would enjoy working as a teacher, nurse, counsellor or social worker.",
+      "text_hi": "मुझे शिक्षक, नर्स, काउंसलर या सामाजिक कार्यकर्ता के रूप में काम करना अच्छा लगेगा।"
+    },
+    {
+      "id": "q17",
+      "type": "E",
+      "text": "I would like to start my own business one day.",
+      "text_hi": "मैं एक दिन अपना ख़ुद का व्यवसाय शुरू करना चाहूँगा/चाहूँगी।"
+    },
+    {
+      "id": "q18",
+      "type": "C",
+      "text": "I like following clear rules and step-by-step instructions.",
+      "text_hi": "मुझे साफ़ नियमों और क़दम-दर-क़दम निर्देशों का पालन करना पसंद है।"
+    },
+    {
+      "id": "q19",
+      "type": "R",
+      "text": "I enjoy making models or doing simple repairs around the house.",
+      "text_hi": "मुझे मॉडल बनाना या घर में छोटी-मोटी मरम्मत करना पसंद है।"
+    },
+    {
+      "id": "q20",
+      "type": "I",
+      "text": "I like studying data or patterns to work out the answer.",
+      "text_hi": "मुझे जवाब निकालने के लिए डेटा या पैटर्न का अध्ययन करना पसंद है।"
+    },
+    {
+      "id": "q21",
+      "type": "A",
+      "text": "I like coming up with new and original ideas.",
+      "text_hi": "मुझे नए और मौलिक विचार सोचना पसंद है।"
+    },
+    {
+      "id": "q22",
+      "type": "S",
+      "text": "I like volunteering or doing community service.",
+      "text_hi": "मुझे स्वयंसेवा या समाज सेवा करना पसंद है।"
+    },
+    {
+      "id": "q23",
+      "type": "E",
+      "text": "I enjoy selling things, organising events or managing money for a group.",
+      "text_hi": "मुझे चीज़ें बेचना, कार्यक्रम आयोजित करना या किसी समूह का पैसा संभालना पसंद है।"
+    },
+    {
+      "id": "q24",
+      "type": "C",
+      "text": "I am careful and notice small mistakes that others miss.",
+      "text_hi": "मैं सावधान रहता/रहती हूँ और वे छोटी ग़लतियाँ पकड़ लेता/लेती हूँ जो दूसरे चूक जाते हैं।"
+    },
+    {
+      "id": "q25",
+      "type": "R",
+      "text": "I enjoy learning how engines, motors or computers work inside.",
+      "text_hi": "मुझे यह सीखना पसंद है कि इंजन, मोटर या कंप्यूटर अंदर से कैसे काम करते हैं।"
+    },
+    {
+      "id": "q26",
+      "type": "I",
+      "text": "I would enjoy a job that involves research and discovering new things.",
+      "text_hi": "मुझे ऐसी नौकरी अच्छी लगेगी जिसमें शोध और नई चीज़ें खोजना हो।"
+    },
+    {
+      "id": "q27",
+      "type": "A",
+      "text": "I would enjoy working in films, fashion, photography or design.",
+      "text_hi": "मुझे फ़िल्म, फ़ैशन, फ़ोटोग्राफ़ी या डिज़ाइन में काम करना अच्छा लगेगा।"
+    },
+    {
+      "id": "q28",
+      "type": "S",
+      "text": "I enjoy working in a team more than working alone.",
+      "text_hi": "मुझे अकेले काम करने से ज़्यादा टीम में काम करना पसंद है।"
+    },
+    {
+      "id": "q29",
+      "type": "E",
+      "text": "I like taking charge and making quick decisions.",
+      "text_hi": "मुझे ज़िम्मेदारी लेना और जल्दी फ़ैसले करना पसंद है।"
+    },
+    {
+      "id": "q30",
+      "type": "C",
+      "text": "I would enjoy an office job such as banking, accounting or administration.",
+      "text_hi": "मुझे बैंकिंग, अकाउंटिंग या प्रशासन जैसी दफ़्तर की नौकरी अच्छी लगेगी।"
+    }
+  ],
+  "instructions_hi": "हर वाक्य पढ़ें और चुनें कि वह आप पर कितना लागू होता है। कोई जवाब सही या ग़लत नहीं है।",
+  "scale_hi": {
+    "1": "बिल्कुल असहमत",
+    "2": "असहमत",
+    "3": "पक्का नहीं",
+    "4": "सहमत",
+    "5": "पूरी तरह सहमत"
+  }
+}

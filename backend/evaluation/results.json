@@ -1,0 +1,1319 @@
+[
+ {
+  "id": "sci-cs-boy-up",
+  "about": "Class 12 science, loves computers and maths, Agra",
+  "seconds": 9.7,
+  "error": null,
+  "meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "attempts": 1,
+   "cached": false,
+   "dropped_ids": []
+  },
+  "careers": [
+   "software-engineer",
+   "cyber-security-analyst",
+   "data-scientist"
+  ],
+  "colleges": [
+   "Indian Institute of Technology, Bombay",
+   "Indian Institute of Technology, Delhi",
+   "Indian Institute of Technology, Kanpur",
+   "Indian Institute of Technology, Madras",
+   "Aligarh Muslim University, Aligarh",
+   "Indian Institute of Technology, Guwahati",
+   "Indian Institute of Technology, Hyderabad",
+   "Indian Institute of Technology, Indore",
+   "Indian Institute of Technology, Kharagpur",
+   "National Institute of Technology, Tiruchirapalli"
+  ],
+  "checks": {
+   "answered": [
+    true,
+    ""
+   ],
+   "careers_fit_stream": [
+    true,
+    ""
+   ],
+   "careers_expected": [
+    true,
+    "got ['software-engineer', 'cyber-security-analyst', 'data-scientist'], expected one of ['software-engineer', 'data-scientist']"
+   ],
+   "colleges_present": [
+    true,
+    "no colleges"
+   ],
+   "colleges_fit_careers": [
+    true,
+    "no course reason: []"
+   ],
+   "colleges_admit_student": [
+    true,
+    "cannot join: []"
+   ],
+   "colleges_right_level": [
+    true,
+    "[]"
+   ],
+   "colleges_fit_stream": [
+    true,
+    "[]"
+   ],
+   "colleges_unique": [
+    true,
+    "['indian institute of technology, bombay', 'indian institute of technology, delhi', 'indian institute of technology, kanpur', 'indian institute of technology, madras', 'aligarh muslim university, aligarh', 'indian institute of technology, guwahati', 'indian institute of technology, hyderabad', 'indian institute of technology, indore', 'indian institute of technology, kharagpur', 'national institute of technology, tiruchirapalli']"
+   ],
+   "colleges_ranked": [
+    true,
+    "none ranked"
+   ],
+   "scholarships_eligible": [
+    true,
+    "[]"
+   ]
+  }
+ },
+ {
+  "id": "sci-bio-girl-ker",
+  "about": "Class 12 science, biology, wants to help people, Kerala",
+  "seconds": 10.1,
+  "error": null,
+  "meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "attempts": 1,
+   "cached": false,
+   "dropped_ids": []
+  },
+  "careers": [
+   "doctor",
+   "physiotherapist",
+   "dentist"
+  ],
+  "colleges": [
+   "All India Institute of Medical Sciences, New Delhi",
+   "Aligarh Muslim University, Aligarh",
+   "All India Institute of Medical Sciences, Bhubaneswar",
+   "All India Institute of Medical Sciences, Jodhpur",
+   "All India Institute of Medical Sciences, Rishikesh"
+  ],
+  "checks": {
+   "answered": [
+    true,
+    ""
+   ],
+   "careers_fit_stream": [
+    true,
+    ""
+   ],
+   "careers_expected": [
+    true,
+    "got ['doctor', 'physiotherapist', 'dentist'], expected one of ['doctor', 'nurse', 'psychologist']"
+   ],
+   "colleges_present": [
+    true,
+    "no colleges"
+   ],
+   "colleges_fit_careers": [
+    true,
+    "no course reason: []"
+   ],
+   "colleges_admit_student": [
+    true,
+    "cannot join: []"
+   ],
+   "colleges_right_level": [
+    true,
+    "[]"
+   ],
+   "colleges_fit_stream": [
+    true,
+    "[]"
+   ],
+   "colleges_unique": [
+    true,
+    "['all india institute of medical sciences, new delhi', 'aligarh muslim university, aligarh', 'all india institute of medical sciences, bhubaneswar', 'all india institute of medical sciences, jodhpur', 'all india institute of medical sciences, rishikesh']"
+   ],
+   "colleges_ranked": [
+    true,
+    "none ranked"
+   ],
+   "scholarships_eligible": [
+    true,
+    "[]"
+   ]
+  }
+ },
+ {
+  "id": "sci-build-boy-raj",
+  "about": "Class 12 science, likes building things, Jaipur",
+  "seconds": 6.7,
+  "error": null,
+  "meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "attempts": 1,
+   "cached": false,
+   "dropped_ids": []
+  },
+  "careers": [
+   "mechanical-engineer",
+   "civil-site-supervisor"
+  ],
+  "colleges": [
+   "Indian Institute of Technology, Bombay",
+   "Indian Institute of Technology, Kanpur",
+   "Indian Institute of Technology, Madras",
+   "Indian Institute of Technology, Roorkee",
+   "Malviya National Institute of Technology, Jaipur"
+  ],
+  "checks": {
+   "answered": [
+    true,
+    ""
+   ],
+   "careers_fit_stream": [
+    true,
+    ""
+   ],
+   "careers_expected": [
+    true,
+    "got ['mechanical-engineer', 'civil-site-supervisor'], expected one of ['civil-engineer', 'mechanical-engineer']"
+   ],
+   "colleges_present": [
+    true,
+    "no colleges"
+   ],
+   "colleges_fit_careers": [
+    true,
+    "no course reason: []"
+   ],
+   "colleges_admit_student": [
+    true,
+    "cannot join: []"
+   ],
+   "colleges_right_level": [
+    true,
+    "[]"
+   ],
+   "colleges_fit_stream": [
+    true,
+    "[]"
+   ],
+   "colleges_unique": [
+    true,
+    "['indian institute of technology, bombay', 'indian institute of technology, kanpur', 'indian institute of technology, madras', 'indian institute of technology, roorkee', 'malviya national institute of technology, jaipur']"
+   ],
+   "colleges_ranked": [
+    true,
+    "none ranked"
+   ],
+   "scholarships_eligible": [
+    true,
+    "[]"
+   ]
+  }
+ },
+ {
+  "id": "sci-research-girl-wb",
+  "about": "Class 12 science, physics and research, Kolkata",
+  "seconds": 8.8,
+  "error": null,
+  "meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "attempts": 1,
+   "cached": false,
+   "dropped_ids": []
+  },
+  "careers": [
+   "research-scientist",
+   "data-scientist",
+   "statistician"
+  ],
+  "colleges": [
+   "Punjab Agricultural University, Ludhiana",
+   "Indian Institute of Technology, Kharagpur",
+   "Cochin University of Science & Technology, Kochi",
+   "National Institute of Technology, Rourkela",
+   "Indian Institute of Technology, Mandi",
+   "Lady Brabourne College"
+  ],
+  "checks": {
+   "answered": [
+    true,
+    ""
+   ],
+   "careers_fit_stream": [
+    true,
+    ""
+   ],
+   "careers_expected": [
+    true,
+    "got ['research-scientist', 'data-scientist', 'statistician'], expected one of ['research-scientist', 'data-scientist']"
+   ],
+   "colleges_present": [
+    true,
+    "no colleges"
+   ],
+   "colleges_fit_careers": [
+    true,
+    "no course reason: []"
+   ],
+   "colleges_admit_student": [
+    true,
+    "cannot join: []"
+   ],
+   "colleges_right_level": [
+    true,
+    "[]"
+   ],
+   "colleges_fit_stream": [
+    true,
+    "[]"
+   ],
+   "colleges_unique": [
+    true,
+    "['punjab agricultural university, ludhiana', 'indian institute of technology, kharagpur', 'cochin university of science & technology, kochi', 'national institute of technology, rourkela', 'indian institute of technology, mandi', 'lady brabourne college']"
+   ],
+   "colleges_ranked": [
+    true,
+    "none ranked"
+   ],
+   "scholarships_eligible": [
+    true,
+    "[]"
+   ]
+  }
+ },
+ {
+  "id": "sci-farm-boy-pb",
+  "about": "Class 12 science, farming family, Ludhiana",
+  "seconds": 6.5,
+  "error": null,
+  "meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "attempts": 1,
+   "cached": false,
+   "dropped_ids": []
+  },
+  "careers": [
+   "forest-officer",
+   "agriculture-officer"
+  ],
+  "colleges": [
+   "Banaras Hindu University, Banaras",
+   "Punjab Agricultural University, Ludhiana",
+   "Aligarh Muslim University, Aligarh",
+   "G.B. Pant Universtiy of Agriculture and Technology, Pantnagar",
+   "Indian Institute of Technology, Kharagpur"
+  ],
+  "checks": {
+   "answered": [
+    true,
+    ""
+   ],
+   "careers_fit_stream": [
+    true,
+    ""
+   ],
+   "careers_expected": [
+    true,
+    "got ['forest-officer', 'agriculture-officer'], expected one of ['agriculture-officer']"
+   ],
+   "colleges_present": [
+    true,
+    "no colleges"
+   ],
+   "colleges_fit_careers": [
+    true,
+    "no course reason: []"
+   ],
+   "colleges_admit_student": [
+    true,
+    "cannot join: []"
+   ],
+   "colleges_right_level": [
+    true,
+    "[]"
+   ],
+   "colleges_fit_stream": [
+    true,
+    "[]"
+   ],
+   "colleges_unique": [
+    true,
+    "['banaras hindu university, banaras', 'punjab agricultural university, ludhiana', 'aligarh muslim university, aligarh', 'g.b. pant universtiy of agriculture and technology, pantnagar', 'indian institute of technology, kharagpur']"
+   ],
+   "colleges_ranked": [
+    true,
+    "none ranked"
+   ],
+   "scholarships_eligible": [
+    true,
+    "[]"
+   ]
+  }
+ },
+ {
+  "id": "com-finance-girl-mh",
+  "about": "Class 12 commerce, accounts and finance, Mumbai",
+  "seconds": 6.2,
+  "error": null,
+  "meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "attempts": 1,
+   "cached": false,
+   "dropped_ids": []
+  },
+  "careers": [
+   "chartered-accountant",
+   "financial-analyst"
+  ],
+  "colleges": [
+   "Hindu College",
+   "Kirori Mal College",
+   "Aligarh Muslim University, Aligarh",
+   "Gujarat National Law University, Gandhinagar",
+   "Shri Ram College of Commerce",
+   "SHRI VILE PARLE KELAVANI MANDALS NARSEE MONJEE INSTITUTE OF MANAGEMENT STUDIES (DEEMED UNIVERSITY), MUMBAI (SVKMs NMIMS)"
+  ],
+  "checks": {
+   "answered": [
+    true,
+    ""
+   ],
+   "careers_fit_stream": [
+    true,
+    ""
+   ],
+   "careers_expected": [
+    true,
+    "got ['chartered-accountant', 'financial-analyst'], expected one of ['chartered-accountant', 'financial-analyst']"
+   ],
+   "colleges_present": [
+    true,
+    "no colleges"
+   ],
+   "colleges_fit_careers": [
+    true,
+    "no course reason: []"
+   ],
+   "colleges_admit_student": [
+    true,
+    "cannot join: []"
+   ],
+   "colleges_right_level": [
+    true,
+    "[]"
+   ],
+   "colleges_fit_stream": [
+    true,
+    "[]"
+   ],
+   "colleges_unique": [
+    true,
+    "['hindu college', 'kirori mal college', 'aligarh muslim university, aligarh', 'gujarat national law university, gandhinagar', 'shri ram college of commerce', 'shri vile parle kelavani mandals narsee monjee institute of management studies (deemed university), mumbai (svkms nmims)']"
+   ],
+   "colleges_ranked": [
+    true,
+    "none ranked"
+   ],
+   "scholarships_eligible": [
+    true,
+    "[]"
+   ]
+  }
+ },
+ {
+  "id": "com-business-boy-guj",
+  "about": "Class 12 commerce, wants own business, Ahmedabad",
+  "seconds": 7.1,
+  "error": null,
+  "meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "attempts": 1,
+   "cached": false,
+   "dropped_ids": []
+  },
+  "careers": [
+   "entrepreneur",
+   "digital-marketer",
+   "marketing-manager"
+  ],
+  "colleges": [
+   "Hindu College",
+   "Kirori Mal College",
+   "Aligarh Muslim University, Aligarh",
+   "Gujarat National Law University, Gandhinagar",
+   "Gujarat University, Ahmedabad"
+  ],
+  "checks": {
+   "answered": [
+    true,
+    ""
+   ],
+   "careers_fit_stream": [
+    true,
+    ""
+   ],
+   "careers_expected": [
+    true,
+    "got ['entrepreneur', 'digital-marketer', 'marketing-manager'], expected one of ['entrepreneur', 'marketing-manager']"
+   ],
+   "colleges_present": [
+    true,
+    "no colleges"
+   ],
+   "colleges_fit_careers": [
+    true,
+    "no course reason: []"
+   ],
+   "colleges_admit_student": [
+    true,
+    "cannot join: []"
+   ],
+   "colleges_right_level": [
+    true,
+    "[]"
+   ],
+   "colleges_fit_stream": [
+    true,
+    "[]"
+   ],
+   "colleges_unique": [
+    true,
+    "['hindu college', 'kirori mal college', 'aligarh muslim university, aligarh', 'gujarat national law university, gandhinagar', 'gujarat university, ahmedabad']"
+   ],
+   "colleges_ranked": [
+    true,
+    "none ranked"
+   ],
+   "scholarships_eligible": [
+    true,
+    "[]"
+   ]
+  }
+ },
+ {
+  "id": "com-bank-sc-girl-bih",
+  "about": "Class 12 commerce, SC, low income, Patna",
+  "seconds": 4.9,
+  "error": null,
+  "meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "attempts": 1,
+   "cached": false,
+   "dropped_ids": []
+  },
+  "careers": [
+   "chartered-accountant",
+   "bank-officer"
+  ],
+  "colleges": [
+   "Hindu College",
+   "Kirori Mal College",
+   "Aligarh Muslim University, Aligarh",
+   "Gujarat National Law University, Gandhinagar",
+   "Patna Women's College"
+  ],
+  "checks": {
+   "answered": [
+    true,
+    ""
+   ],
+   "careers_fit_stream": [
+    true,
+    ""
+   ],
+   "careers_expected": [
+    true,
+    "got ['chartered-accountant', 'bank-officer'], expected one of ['bank-officer', 'chartered-accountant', 'financial-analyst']"
+   ],
+   "colleges_present": [
+    true,
+    "no colleges"
+   ],
+   "colleges_fit_careers": [
+    true,
+    "no course reason: []"
+   ],
+   "colleges_admit_student": [
+    true,
+    "cannot join: []"
+   ],
+   "colleges_right_level": [
+    true,
+    "[]"
+   ],
+   "colleges_fit_stream": [
+    true,
+    "[]"
+   ],
+   "colleges_unique": [
+    true,
+    "['hindu college', 'kirori mal college', 'aligarh muslim university, aligarh', 'gujarat national law university, gandhinagar', \"patna women's college\"]"
+   ],
+   "colleges_ranked": [
+    true,
+    "none ranked"
+   ],
+   "scholarships_eligible": [
+    true,
+    "[]"
+   ],
+   "scholarships_expected": [
+    true,
+    "missing []"
+   ]
+  }
+ },
+ {
+  "id": "arts-writing-boy-pb",
+  "about": "Class 12 arts, writing and history, Patiala",
+  "seconds": 5.7,
+  "error": null,
+  "meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "attempts": 1,
+   "cached": false,
+   "dropped_ids": []
+  },
+  "careers": [
+   "journalist",
+   "content-writer",
+   "archaeologist"
+  ],
+  "colleges": [
+   "Atma Ram Sanatan Dharam College",
+   "Banaras Hindu University, Banaras",
+   "Jadavpur University, Kolkata",
+   "University of Delhi",
+   "Guru Gobind Singh Indraprastha University",
+   "Chitkara University, Patiala"
+  ],
+  "checks": {
+   "answered": [
+    true,
+    ""
+   ],
+   "careers_fit_stream": [
+    true,
+    ""
+   ],
+   "careers_expected": [
+    true,
+    "got ['journalist', 'content-writer', 'archaeologist'], expected one of ['journalist', 'historian']"
+   ],
+   "colleges_present": [
+    true,
+    "no colleges"
+   ],
+   "colleges_fit_careers": [
+    true,
+    "no course reason: []"
+   ],
+   "colleges_admit_student": [
+    true,
+    "cannot join: []"
+   ],
+   "colleges_right_level": [
+    true,
+    "[]"
+   ],
+   "colleges_fit_stream": [
+    true,
+    "[]"
+   ],
+   "colleges_unique": [
+    true,
+    "['atma ram sanatan dharam college', 'banaras hindu university, banaras', 'jadavpur university, kolkata', 'university of delhi', 'guru gobind singh indraprastha university', 'chitkara university, patiala']"
+   ],
+   "colleges_ranked": [
+    true,
+    "none ranked"
+   ],
+   "scholarships_eligible": [
+    true,
+    "[]"
+   ]
+  }
+ },
+ {
+  "id": "arts-law-girl-dl",
+  "about": "Class 12 arts, debating and law, Delhi",
+  "seconds": 5.4,
+  "error": null,
+  "meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "attempts": 1,
+   "cached": false,
+   "dropped_ids": []
+  },
+  "careers": [
+   "lawyer",
+   "company-secretary",
+   "social-worker"
+  ],
+  "colleges": [
+   "National Law School of India University, Bangalore",
+   "National Law University, Delhi",
+   "Gujarat National Law University, Gandhinagar",
+   "University of Delhi",
+   "Jamia Hamdard"
+  ],
+  "checks": {
+   "answered": [
+    true,
+    ""
+   ],
+   "careers_fit_stream": [
+    true,
+    ""
+   ],
+   "careers_expected": [
+    true,
+    "got ['lawyer', 'company-secretary', 'social-worker'], expected one of ['lawyer', 'civil-services']"
+   ],
+   "colleges_present": [
+    true,
+    "no colleges"
+   ],
+   "colleges_fit_careers": [
+    true,
+    "no course reason: []"
+   ],
+   "colleges_admit_student": [
+    true,
+    "cannot join: []"
+   ],
+   "colleges_right_level": [
+    true,
+    "[]"
+   ],
+   "colleges_fit_stream": [
+    true,
+    "[]"
+   ],
+   "colleges_unique": [
+    true,
+    "['national law school of india university, bangalore', 'national law university, delhi', 'gujarat national law university, gandhinagar', 'university of delhi', 'jamia hamdard']"
+   ],
+   "colleges_ranked": [
+    true,
+    "none ranked"
+   ],
+   "scholarships_eligible": [
+    true,
+    "[]"
+   ]
+  }
+ },
+ {
+  "id": "arts-ias-boy-jk",
+  "about": "Class 12 arts, public service, Srinagar",
+  "seconds": 80.1,
+  "error": "HTTP 503: {\"detail\":\"No AI provider returned a valid answer. groq: unavailable (BadRequestError: Error code: 400 - Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.);",
+  "meta": null,
+  "careers": [],
+  "colleges": [],
+  "checks": {
+   "answered": [
+    false,
+    "HTTP 503: {\"detail\":\"No AI provider returned a valid answer. groq: unavailable (BadRequestError: Error code: 400 - Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.);"
+   ]
+  }
+ },
+ {
+  "id": "arts-design-girl-ka",
+  "about": "Class 12 arts, drawing and design, Bengaluru",
+  "seconds": 5.8,
+  "error": null,
+  "meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "attempts": 1,
+   "cached": false,
+   "dropped_ids": []
+  },
+  "careers": [
+   "animator",
+   "graphic-designer",
+   "fashion-designer"
+  ],
+  "colleges": [
+   "Indian Institute of Technology, Bombay",
+   "Indian Institute of Technology, Delhi",
+   "Indian Institute of Technology, Guwahati",
+   "Guru Gobind Singh Indraprastha University",
+   "Alliance University. Bangalore"
+  ],
+  "checks": {
+   "answered": [
+    true,
+    ""
+   ],
+   "careers_fit_stream": [
+    true,
+    ""
+   ],
+   "careers_expected": [
+    true,
+    "got ['animator', 'graphic-designer', 'fashion-designer'], expected one of ['graphic-designer']"
+   ],
+   "colleges_present": [
+    true,
+    "no colleges"
+   ],
+   "colleges_fit_careers": [
+    true,
+    "no course reason: []"
+   ],
+   "colleges_admit_student": [
+    true,
+    "cannot join: []"
+   ],
+   "colleges_right_level": [
+    true,
+    "[]"
+   ],
+   "colleges_fit_stream": [
+    true,
+    "[]"
+   ],
+   "colleges_unique": [
+    true,
+    "['indian institute of technology, bombay', 'indian institute of technology, delhi', 'indian institute of technology, guwahati', 'guru gobind singh indraprastha university', 'alliance university. bangalore']"
+   ],
+   "colleges_ranked": [
+    true,
+    "none ranked"
+   ],
+   "scholarships_eligible": [
+    true,
+    "[]"
+   ]
+  }
+ },
+ {
+  "id": "arts-social-st-boy-od",
+  "about": "Class 12 arts, ST, wants to help community, Odisha",
+  "seconds": 5.9,
+  "error": null,
+  "meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "attempts": 1,
+   "cached": false,
+   "dropped_ids": []
+  },
+  "careers": [
+   "social-worker",
+   "special-educator",
+   "teacher"
+  ],
+  "colleges": [
+   "Guru Gobind Singh Indraprastha University",
+   "Jamia Millia Islamia University",
+   "Madras Christian College",
+   "Amity University, Uttar Pradesh",
+   "Bishop Heber College, Tiruchirappalli",
+   "Siksha 'O' Anusandhan"
+  ],
+  "checks": {
+   "answered": [
+    true,
+    ""
+   ],
+   "careers_fit_stream": [
+    true,
+    ""
+   ],
+   "careers_expected": [
+    true,
+    "got ['social-worker', 'special-educator', 'teacher'], expected one of ['social-worker', 'teacher']"
+   ],
+   "colleges_present": [
+    true,
+    "no colleges"
+   ],
+   "colleges_fit_careers": [
+    true,
+    "no course reason: []"
+   ],
+   "colleges_admit_student": [
+    true,
+    "cannot join: []"
+   ],
+   "colleges_right_level": [
+    true,
+    "[]"
+   ],
+   "colleges_fit_stream": [
+    true,
+    "[]"
+   ],
+   "colleges_unique": [
+    true,
+    "['guru gobind singh indraprastha university', 'jamia millia islamia university', 'madras christian college', 'amity university, uttar pradesh', 'bishop heber college, tiruchirappalli', \"siksha 'o' anusandhan\"]"
+   ],
+   "colleges_ranked": [
+    true,
+    "none ranked"
+   ],
+   "scholarships_eligible": [
+    true,
+    "[]"
+   ],
+   "scholarships_expected": [
+    true,
+    "missing []"
+   ]
+  }
+ },
+ {
+  "id": "sci-girl-tech-obc-ts",
+  "about": "Class 12 science, OBC girl, wants engineering, Hyderabad",
+  "seconds": 6.1,
+  "error": null,
+  "meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "attempts": 1,
+   "cached": false,
+   "dropped_ids": []
+  },
+  "careers": [
+   "electronics-engineer",
+   "software-engineer"
+  ],
+  "colleges": [
+   "Indian Institute of Technology, Guwahati",
+   "Indian Institute of Technology, Kharagpur",
+   "Indian Institute of Technology, Roorkee",
+   "National Institute of Technology, Tiruchirapalli",
+   "Osmania University, Hyderabad"
+  ],
+  "checks": {
+   "answered": [
+    true,
+    ""
+   ],
+   "careers_fit_stream": [
+    true,
+    ""
+   ],
+   "careers_expected": [
+    true,
+    "got ['electronics-engineer', 'software-engineer'], expected one of ['software-engineer', 'data-scientist', 'civil-engineer', 'mechanical-engineer']"
+   ],
+   "colleges_present": [
+    true,
+    "no colleges"
+   ],
+   "colleges_fit_careers": [
+    true,
+    "no course reason: []"
+   ],
+   "colleges_admit_student": [
+    true,
+    "cannot join: []"
+   ],
+   "colleges_right_level": [
+    true,
+    "[]"
+   ],
+   "colleges_fit_stream": [
+    true,
+    "[]"
+   ],
+   "colleges_unique": [
+    true,
+    "['indian institute of technology, guwahati', 'indian institute of technology, kharagpur', 'indian institute of technology, roorkee', 'national institute of technology, tiruchirapalli', 'osmania university, hyderabad']"
+   ],
+   "colleges_ranked": [
+    true,
+    "none ranked"
+   ],
+   "scholarships_eligible": [
+    true,
+    "[]"
+   ],
+   "scholarships_expected": [
+    true,
+    "missing []"
+   ]
+  }
+ },
+ {
+  "id": "sci-rich-boy-tn",
+  "about": "Class 12 science, high family income, Chennai",
+  "seconds": 6.4,
+  "error": null,
+  "meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "attempts": 1,
+   "cached": false,
+   "dropped_ids": []
+  },
+  "careers": [
+   "software-engineer",
+   "data-scientist",
+   "cyber-security-analyst"
+  ],
+  "colleges": [
+   "Indian Institute of Science, Bangalore",
+   "Indian Institute of Technology, Bombay",
+   "Indian Institute of Technology, Delhi",
+   "Indian Institute of Technology, Madras",
+   "National Institute of Technology, Tiruchirapalli"
+  ],
+  "checks": {
+   "answered": [
+    true,
+    ""
+   ],
+   "careers_fit_stream": [
+    true,
+    ""
+   ],
+   "careers_expected": [
+    true,
+    "got ['software-engineer', 'data-scientist', 'cyber-security-analyst'], expected one of ['software-engineer', 'data-scientist']"
+   ],
+   "colleges_present": [
+    true,
+    "no colleges"
+   ],
+   "colleges_fit_careers": [
+    true,
+    "no course reason: []"
+   ],
+   "colleges_admit_student": [
+    true,
+    "cannot join: []"
+   ],
+   "colleges_right_level": [
+    true,
+    "[]"
+   ],
+   "colleges_fit_stream": [
+    true,
+    "[]"
+   ],
+   "colleges_unique": [
+    true,
+    "['indian institute of science, bangalore', 'indian institute of technology, bombay', 'indian institute of technology, delhi', 'indian institute of technology, madras', 'national institute of technology, tiruchirapalli']"
+   ],
+   "colleges_ranked": [
+    true,
+    "none ranked"
+   ],
+   "scholarships_eligible": [
+    true,
+    "[]"
+   ],
+   "scholarships_forbidden": [
+    true,
+    "listed []"
+   ]
+  }
+ },
+ {
+  "id": "voc-hotel-boy-hp",
+  "about": "Class 12 vocational, hospitality, Himachal",
+  "seconds": 6.2,
+  "error": null,
+  "meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "attempts": 1,
+   "cached": false,
+   "dropped_ids": []
+  },
+  "careers": [
+   "chef",
+   "hotel-manager",
+   "travel-consultant"
+  ],
+  "colleges": [
+   "Jamia Millia Islamia University",
+   "Panjab University,Chandigarh",
+   "Chandigarh University",
+   "Amity University, Uttar Pradesh",
+   "Chaudhary Sarwan Kumar Himachal Pardesh Krishi Vishvavidyalaya, Palampur"
+  ],
+  "checks": {
+   "answered": [
+    true,
+    ""
+   ],
+   "careers_fit_stream": [
+    true,
+    ""
+   ],
+   "careers_expected": [
+    true,
+    "got ['chef', 'hotel-manager', 'travel-consultant'], expected one of ['hotel-manager', 'entrepreneur', 'electrical-technician']"
+   ],
+   "colleges_present": [
+    true,
+    "no colleges"
+   ],
+   "colleges_fit_careers": [
+    true,
+    "no course reason: []"
+   ],
+   "colleges_admit_student": [
+    true,
+    "cannot join: []"
+   ],
+   "colleges_right_level": [
+    true,
+    "[]"
+   ],
+   "colleges_fit_stream": [
+    true,
+    "[]"
+   ],
+   "colleges_unique": [
+    true,
+    "['jamia millia islamia university', 'panjab university,chandigarh', 'chandigarh university', 'amity university, uttar pradesh', 'chaudhary sarwan kumar himachal pardesh krishi vishvavidyalaya, palampur']"
+   ],
+   "colleges_ranked": [
+    true,
+    "none ranked"
+   ],
+   "scholarships_eligible": [
+    true,
+    "[]"
+   ]
+  }
+ },
+ {
+  "id": "c10-tech-boy-mh",
+  "about": "Class 10, hands-on, wants a diploma, Pune",
+  "seconds": 4.9,
+  "error": null,
+  "meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "attempts": 1,
+   "cached": false,
+   "dropped_ids": [
+    "jee-main"
+   ]
+  },
+  "careers": [
+   "electrical-engineer",
+   "mechanical-engineer"
+  ],
+  "colleges": [
+   "Aligarh Muslim University, Aligarh",
+   "Jamia Millia Islamia University",
+   "Maulana Azad National Urdu University, Hyderabad",
+   "Veermata Jijabai Technological Institute Matunga Mumbai",
+   "Birla Institute of Technology, Ranchi"
+  ],
+  "checks": {
+   "answered": [
+    true,
+    ""
+   ],
+   "careers_expected": [
+    true,
+    "got ['electrical-engineer', 'mechanical-engineer'], expected one of ['electrical-technician', 'mechanical-draughtsman', 'civil-site-supervisor', 'mechanical-engineer', 'civil-engineer']"
+   ],
+   "colleges_fit_careers": [
+    true,
+    "no course reason: []"
+   ],
+   "colleges_admit_student": [
+    true,
+    "cannot join: []"
+   ],
+   "colleges_right_level": [
+    true,
+    "[]"
+   ],
+   "colleges_unique": [
+    true,
+    "['aligarh muslim university, aligarh', 'jamia millia islamia university', 'maulana azad national urdu university, hyderabad', 'veermata jijabai technological institute matunga mumbai', 'birla institute of technology, ranchi']"
+   ],
+   "scholarships_eligible": [
+    true,
+    "[]"
+   ]
+  }
+ },
+ {
+  "id": "c10-care-girl-as",
+  "about": "Class 10, caring, Assam",
+  "seconds": 6.5,
+  "error": null,
+  "meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "attempts": 1,
+   "cached": false,
+   "dropped_ids": [
+    "neet-ug"
+   ]
+  },
+  "careers": [
+   "doctor",
+   "dietitian",
+   "physiotherapist"
+  ],
+  "colleges": [
+   "S.R.M. Institute of Science & Technology, Chennai",
+   "Sant Longowal Institute of Engg. & Tech., Longowal",
+   "Lnct University",
+   "Dr. B. R. Ambedkar University, Agra",
+   "Guru Nanak Dev University, Amritsar",
+   "Central Institute of Technology, Kokrajhar"
+  ],
+  "checks": {
+   "answered": [
+    true,
+    ""
+   ],
+   "careers_expected": [
+    true,
+    "got ['doctor', 'dietitian', 'physiotherapist'], expected one of ['nurse', 'doctor', 'social-worker', 'teacher', 'psychologist', 'physiotherapist', 'dietitian', 'counsellor']"
+   ],
+   "colleges_fit_careers": [
+    true,
+    "no course reason: []"
+   ],
+   "colleges_admit_student": [
+    true,
+    "cannot join: []"
+   ],
+   "colleges_right_level": [
+    true,
+    "[]"
+   ],
+   "colleges_unique": [
+    true,
+    "['s.r.m. institute of science & technology, chennai', 'sant longowal institute of engg. & tech., longowal', 'lnct university', 'dr. b. r. ambedkar university, agra', 'guru nanak dev university, amritsar', 'central institute of technology, kokrajhar']"
+   ],
+   "scholarships_eligible": [
+    true,
+    "[]"
+   ]
+  }
+ },
+ {
+  "id": "c10-unsure-mp",
+  "about": "Class 10, not sure yet, no gender given, Bhopal",
+  "seconds": 6.6,
+  "error": null,
+  "meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "attempts": 1,
+   "cached": false,
+   "dropped_ids": []
+  },
+  "careers": [
+   "actor",
+   "defence-officer",
+   "dentist"
+  ],
+  "colleges": [],
+  "checks": {
+   "answered": [
+    true,
+    ""
+   ],
+   "scholarships_eligible": [
+    true,
+    "[]"
+   ]
+  }
+ },
+ {
+  "id": "sci-hindi-girl-up",
+  "about": "Class 12 science, wants advice in Hindi, Lucknow",
+  "seconds": 5.5,
+  "error": null,
+  "meta": {
+   "provider": "groq",
+   "model": "openai/gpt-oss-120b",
+   "attempts": 1,
+   "cached": false,
+   "dropped_ids": []
+  },
+  "careers": [
+   "teacher",
+   "special-educator"
+  ],
+  "colleges": [
+   "Aligarh Muslim University, Aligarh",
+   "Banaras Hindu University, Banaras",
+   "University of Delhi",
+   "University of Kerala, Thiruvananthapuram",
+   "King George Medical University"
+  ],
+  "checks": {
+   "answered": [
+    true,
+    ""
+   ],
+   "careers_fit_stream": [
+    true,
+    ""
+   ],
+   "careers_expected": [
+    true,
+    "got ['teacher', 'special-educator'], expected one of ['doctor', 'nurse', 'teacher', 'research-scientist', 'psychologist']"
+   ],
+   "colleges_present": [
+    true,
+    "no colleges"
+   ],
+   "colleges_fit_careers": [
+    true,
+    "no course reason: []"
+   ],
+   "colleges_admit_student": [
+    true,
+    "cannot join: []"
+   ],
+   "colleges_right_level": [
+    true,
+    "[]"
+   ],
+   "colleges_fit_stream": [
+    true,
+    "[]"
+   ],
+   "colleges_unique": [
+    true,
+    "['aligarh muslim university, aligarh', 'banaras hindu university, banaras', 'university of delhi', 'university of kerala, thiruvananthapuram', 'king george medical university']"
+   ],
+   "colleges_ranked": [
+    true,
+    "none ranked"
+   ],
+   "scholarships_eligible": [
+    true,
+    "[]"
+   ],
+   "language": [
+    true,
+    "no Hindi (Devanagari) text"
+   ]
+  }
+ }
+]

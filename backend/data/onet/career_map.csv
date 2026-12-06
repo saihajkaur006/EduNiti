@@ -1,0 +1,86 @@
+id,name,onet_code,streams,course_keywords,exam_ids,description
+software-engineer,Software Engineer,15-1252.00,science,Computer;Information Technology;Artificial Intelligence;BCA;B.Sc,jee-main;cuet-ug,"Designs and builds software, apps and websites."
+data-scientist,Data Scientist,15-2051.00,science;commerce,Computer;B.Sc;Economics;Physics;Data Science;Artificial Intelligence;Statistics,jee-main;cuet-ug,Finds patterns in data to help organisations make decisions.
+cyber-security-analyst,Cyber Security Analyst,15-1212.00,science,Computer;Information Technology;Cyber,jee-main;cuet-ug,Protects computer systems and data from hackers and attacks.
+web-developer,Web Developer,15-1254.00,science;commerce,Computer;BCA;Information Technology,cuet-ug,Builds and maintains websites and web apps.
+ux-designer,UX / Interface Designer,15-1255.00,science;commerce;arts,Design;Computer;Communication Design,uceed;nid-dat,Designs how apps and websites look and feel so they are easy to use.
+civil-engineer,Civil Engineer,17-2051.00,science,Civil,jee-main,"Plans and builds roads, bridges, buildings and water systems."
+mechanical-engineer,Mechanical Engineer,17-2141.00,science,Mechanical,jee-main,"Designs machines, engines and manufacturing systems."
+electrical-engineer,Electrical Engineer,17-2071.00,science,Electrical,jee-main,"Designs power systems, electrical equipment and wiring for buildings and industry."
+electronics-engineer,Electronics Engineer,17-2072.00,science,Electronics;Communication,jee-main,"Designs circuits, communication systems and electronic devices."
+chemical-engineer,Chemical Engineer,17-2041.00,science,Chemical,jee-main,"Turns raw materials into products like fuels, medicines and plastics at scale."
+aerospace-engineer,Aerospace Engineer,17-2011.00,science,Aeronautical;Aerospace,jee-main,"Designs and tests aircraft, satellites and rockets."
+biomedical-engineer,Biomedical Engineer,17-2031.00,science,Biomedical;Biotechnology,jee-main,Builds medical devices and technology used in healthcare.
+environmental-engineer,Environmental Engineer,17-2081.00,science,Environmental,jee-main,"Solves pollution, waste and clean-water problems."
+architect,Architect,17-1011.00,science,Architecture;B.Arch,nata,"Designs buildings and spaces that are safe, useful and beautiful."
+electrical-technician,Electrical Technician,47-2111.00,vocational;science,Electrical,,Installs and repairs electrical wiring and equipment.
+civil-site-supervisor,Civil Site Supervisor,17-3022.00,vocational;science,Civil,,Supervises construction work on site and checks quality and safety.
+mechanical-draughtsman,Mechanical Draughtsman,17-3013.00,vocational;science,Mechanical,,"Draws technical plans for machines and parts, often with CAD software."
+automobile-technician,Automobile Technician,49-3023.00,vocational;science,Automobile;Mechanical,,"Repairs and services cars, bikes and other vehicles."
+doctor,Doctor (MBBS),29-1215.00,science,MBBS,neet-ug,Studies medicine and biology to diagnose and treat illness and help people stay healthy.
+dentist,Dentist,29-1021.00,science,BDS;Dental,neet-ug,Treats teeth and gums and helps people keep healthy mouths.
+nurse,Nurse,29-1141.00,science,Nursing,,Gives medical care to patients in hospitals and clinics and works closely with doctors.
+pharmacist,Pharmacist,29-1051.00,science,Pharmacy;Pharm,,Prepares and gives out medicines and explains how to use them safely.
+physiotherapist,Physiotherapist,29-1123.00,science,Physiotherapy;BPT,,"Helps people recover movement after injury, illness or surgery."
+medical-lab-technologist,Medical Lab Technologist,29-2011.00,science,Medical Lab;MLT;Laboratory,,Runs tests on blood and samples that help doctors diagnose disease.
+radiology-technologist,Radiology Technologist,29-2034.00,science,Radiology;Imaging;X-Ray,,"Takes X-rays, scans and other medical images."
+optometrist,Optometrist,29-1041.00,science,Optometry,,Tests eyesight and prescribes glasses and lenses.
+dietitian,Dietitian / Nutritionist,29-1031.00,science,Nutrition;Dietetics;Food,,Plans healthy diets for patients and the public.
+veterinarian,Veterinarian,29-1131.00,science,Veterinary;B.V.Sc,neet-ug,"Treats and cares for animals, from pets to farm animals."
+psychologist,Psychologist,19-3033.00,arts;science,Psychology;B.A.,cuet-ug,Helps people understand their thoughts and feelings.
+counsellor,Career / School Counsellor,21-1012.00,arts;science;commerce,Psychology;B.A.,cuet-ug,"Guides students on studies, careers and personal problems."
+research-scientist,Research Scientist (Physics),19-2012.00,science,B.Sc;Physics,cuet-ug,Studies how the physical world works through experiments and theory.
+chemist,Chemist,19-2031.00,science,Chemistry,cuet-ug,"Studies substances and creates new materials, medicines and products."
+biotechnologist,Biotechnologist,19-1021.00,science,Biotechnology;Biochemistry;Microbiology;Biology,cuet-ug,"Uses living cells and biology to develop medicines, crops and products."
+microbiologist,Microbiologist,19-1022.00,science,Microbiology;Biology,cuet-ug,"Studies bacteria, viruses and other microbes."
+statistician,Statistician,15-2041.00,science;commerce,Statistics;Mathematics,cuet-ug,Collects and analyses numbers to answer questions and make predictions.
+actuary,Actuary,15-2011.00,science;commerce,Statistics;Mathematics;Actuarial,,"Uses maths and statistics to measure financial risk, mainly for insurance."
+environmental-scientist,Environmental Scientist,19-2041.00,science,Environmental;Environment,cuet-ug,Studies the environment and finds ways to protect it.
+geologist,Geologist,19-2042.00,science,Geology,cuet-ug,"Studies rocks, minerals, earthquakes and the Earth's history."
+agriculture-officer,Agriculture Officer,19-1013.00,science,Agriculture;Agri,cuet-ug,Helps farmers grow better crops and use land and water well.
+farm-manager,Farm Manager,11-9013.00,science;vocational,Agriculture;Agri,cuet-ug,Runs a farm or agricultural business.
+forest-officer,Forest Officer,19-1032.00,science,Forestry;Agriculture,cuet-ug,Protects and manages forests and wildlife.
+food-technologist,Food Technologist,19-1012.00,science,Food Technology;Food,cuet-ug,Develops and tests food products so they are safe and tasty.
+chartered-accountant,Chartered Accountant,13-2011.00,commerce;arts;science,B.Com,ca-foundation,"Audits accounts, handles tax and advises businesses on money and finance."
+financial-analyst,Financial Analyst,13-2051.00,commerce;science,B.Com;Economics,cuet-ug,"Studies markets, companies and finance to guide investment decisions."
+bank-officer,Bank Officer,13-2072.00,commerce;arts;science,B.Com;B.A.;B.Sc,cuet-ug,"Manages customer accounts, loans and services at a bank."
+company-secretary,Company Secretary,13-1041.00,commerce;arts,B.Com;Law,,Makes sure a company follows the law and its rules.
+economist,Economist,19-3011.00,arts;commerce,Economics,cuet-ug,"Studies how money, trade and resources work in society."
+entrepreneur,Entrepreneur,11-1021.00,commerce;arts;science;vocational,B.Com;BBA;Business,,Starts and runs their own business.
+marketing-manager,Marketing Manager,11-2021.00,commerce;arts,B.Com;BBA;Economics;Marketing,cuet-ug,Plans how products are advertised and sold.
+hr-manager,HR Manager,11-3121.00,commerce;arts;science,BBA;Business;Psychology,cuet-ug,Hires people and looks after staff in an organisation.
+logistics-manager,Logistics / Supply Chain Manager,13-1081.00,commerce;science,BBA;Logistics;Business,cuet-ug,Plans how goods move from factories to customers.
+digital-marketer,Digital Marketer,13-1161.01,commerce;arts;science,BBA;Marketing;Mass Communication;Computer,cuet-ug,"Promotes brands online through search, social media and ads."
+event-manager,Event Manager,13-1121.00,commerce;arts,BBA;Event;Hospitality,,"Plans and runs weddings, conferences and other events."
+lawyer,Lawyer,23-1011.00,arts;commerce;science,LLB;Law;LL.B,clat,Advises people and companies on the law and represents them in court.
+civil-services,Civil Services Officer (IAS/IPS),11-1011.00,arts;commerce;science,B.A.;B.Sc;B.Com,cuet-ug,Runs government departments and districts after the UPSC exam.
+police-officer,Police Officer,33-3051.00,arts;commerce;science,B.A.;B.Sc;B.Com,,Keeps people safe and enforces the law.
+defence-officer,Defence Officer,55-1019.00,science;arts;commerce,B.Sc;B.A.,nda,"Leads teams in the Army, Navy or Air Force."
+teacher,Teacher,25-2031.00,arts;science;commerce,B.A.;B.Sc;B.Com,cuet-ug,Teaches school students and helps them learn and grow.
+special-educator,Special Educator,25-2058.00,arts;science,Special Education;Psychology,,Teaches children with disabilities or learning difficulties.
+librarian,Librarian,25-4022.00,arts;science;commerce,Library,,"Manages books, information and digital resources for readers."
+social-worker,Social Worker,21-1021.00,arts,B.A.;Social Work,cuet-ug,Helps people and communities facing hardship.
+journalist,Journalist,27-3023.00,arts;commerce;science,B.A.;Journalism;English;History;Mass Communication,cuet-ug,"Finds, checks and reports news for newspapers, TV and online media."
+content-writer,Writer / Content Writer,27-3043.00,arts;commerce;science,English;B.A.;Journalism,cuet-ug,"Writes articles, stories and content for books, brands and websites."
+translator,Translator / Interpreter,27-3091.00,arts,English;Hindi;French;German;Language,cuet-ug,Translates writing or speech from one language to another.
+graphic-designer,Graphic Designer,27-1024.00,arts;commerce;science;vocational,Design;Fine Arts;Visual Arts,nid-dat;uceed,"Creates visual designs for brands, ads and digital media."
+fashion-designer,Fashion Designer,27-1022.00,arts;commerce;science;vocational,Fashion;Design;Apparel,nid-dat,"Designs clothes, shoes and accessories."
+interior-designer,Interior Designer,27-1025.00,arts;commerce;science;vocational,Interior;Design,nid-dat;uceed,"Designs the inside of homes, offices and shops."
+animator,Animator / VFX Artist,27-1014.00,arts;commerce;science;vocational,Animation;Design;Multimedia;Fine Arts,nid-dat;uceed,"Creates animation and visual effects for films, games and ads."
+photographer,Photographer,27-4021.00,arts;commerce;science;vocational,Photography;Fine Arts;Mass Communication,,"Takes photographs for news, events, brands and art."
+film-editor,Film and Video Editor,27-4032.00,arts;commerce;science;vocational,Film;Mass Communication;Media,,Edits film and video into finished stories.
+musician,Musician / Singer,27-2042.00,arts,Music;B.Mus,,"Performs, composes or teaches music."
+actor,Actor / Theatre Artist,27-2011.00,arts,Theatre;Drama;Performing Arts,,"Performs in theatre, films, TV and online shows."
+historian,Historian,19-3093.00,arts,History;Archaeology,cuet-ug,Researches and writes about the past.
+archaeologist,Archaeologist / Anthropologist,19-3091.00,arts,Archaeology;Anthropology;History,cuet-ug,"Studies past human life through sites, objects and cultures."
+geographer,Geographer,19-3092.00,arts;science,Geography,cuet-ug,"Studies places, people and how they interact with land and climate."
+political-scientist,Political Scientist,19-3094.00,arts,Political Science;Politics,cuet-ug,"Studies governments, politics and public policy."
+sociologist,Sociologist,19-3041.00,arts,Sociology,cuet-ug,"Studies society, groups and social problems."
+hotel-manager,Hotel Manager,11-9081.00,arts;commerce;science;vocational,Hotel;Hospitality,,Runs hotels and makes sure guests are well looked after.
+chef,Chef,35-1011.00,vocational;arts;commerce;science,Hotel;Catering;Culinary,,Plans menus and cooks in restaurants and hotels.
+travel-consultant,Travel and Tourism Consultant,41-3041.00,arts;commerce;science;vocational,Tourism;Travel,,Plans trips and holidays for travellers.
+pilot,Pilot,53-2011.00,science,Aviation;Pilot;Physics,,Flies aircraft carrying passengers or cargo.
+air-traffic-controller,Air Traffic Controller,53-2021.00,science,Aviation;Physics;Engineering,,Guides aircraft safely on the ground and in the air.
+merchant-navy-officer,Merchant Navy Officer,53-5021.00,science,Nautical;Marine,,Navigates and runs ships that carry cargo around the world.
+sports-coach,Sports Coach,27-2022.00,arts;commerce;science;vocational,Physical Education;B.P.E.;Sports,,Trains athletes and teams to perform better.
+fitness-trainer,Fitness Trainer / Yoga Instructor,39-9031.00,arts;commerce;science;vocational,Physical Education;Sports;Yoga,,Leads exercise and yoga sessions and helps people get fit.
